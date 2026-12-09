@@ -1,0 +1,73 @@
+{
+  "runs": 180,
+  "history_rows": 65918,
+  "errors": 0,
+  "error_records": [],
+  "checks": {
+    "10": {
+      "runs": 90,
+      "method_counts": {
+        "cc": 30,
+        "divide_then_plan": 30,
+        "plan_then_divide": 30
+      },
+      "wall_counts": {
+        "cc": 7,
+        "divide_then_plan": 3,
+        "plan_then_divide": 4
+      },
+      "first_complete_max": 1,
+      "max_common_evaluation": 184,
+      "max_evaluation": 385,
+      "final_mean_total": {
+        "cc": 3231.755918,
+        "divide_then_plan": 3252.988466,
+        "plan_then_divide": 3231.964873
+      }
+    },
+    "20": {
+      "runs": 90,
+      "method_counts": {
+        "cc": 30,
+        "divide_then_plan": 30,
+        "plan_then_divide": 30
+      },
+      "wall_counts": {
+        "cc": 6,
+        "divide_then_plan": 4,
+        "plan_then_divide": 19
+      },
+      "first_complete_max": 1,
+      "max_common_evaluation": 194,
+      "max_evaluation": 385,
+      "final_mean_total": {
+        "cc": 6939.651476,
+        "divide_then_plan": 7001.7255,
+        "plan_then_divide": 7022.281777
+      }
+    }
+  },
+  "unique_run_keys": 180,
+  "history_types": {
+    "full_candidate": 180,
+    "refresh_only": 0,
+    "missing": 0
+  },
+  "source_root": "/home/ps/Desktop/Graph_planning/graph-uav-experiments",
+  "output_files": {
+    "evaluation_history.csv.gz": "412bc29d9bbafcd93148281e09b7683bfaf208debd057e7ec69b247e696274ce",
+    "runs.csv": "7ce7a02e95431323309e33fb94b4437beb3593e2f7e8627d6c170ae4b5299fa2"
+  },
+  "readme_sha256": "f0d48b81026f01c2a240bcc7eb2071cf3c50dd48f86bc1878f83dec3de6c6c44",
+  "source_hashes": {
+    "formal10_manifest.json": "50a1d29497f20c9de7e6ca084e8822ae408daeaa90823a799cab862b5b8dac09",
+    "formal20_manifest.json": "cbd872bf4e3e1b3e36c1790e125739dbca58a2db1ed178075a437705e7d0f649",
+    "formal10_run/rows.json": "7b724057cf49af0bd6e48163a39ab0624389fb258e329d157a9b9d7686b5f177",
+    "formal10_run_result_count": 0,
+    "formal10_run_files_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "formal20_run/rows.json": "dd7ed3dc50b08c9442c5b981dc228b1c0a870c3c4cc2c40b569fa467554fcf62",
+    "formal20_run_result_count": 0,
+    "formal20_run_files_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "export_script": "d4b71f50677373e26af55a3f8c772f9e7bd023151f81eed10f7a7cccb6070f8b"
+  }
+}
