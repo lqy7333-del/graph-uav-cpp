@@ -1,0 +1,76 @@
+{
+  "runs": 120,
+  "history_rows": 35285,
+  "unique_run_keys": 120,
+  "errors": 0,
+  "error_records": [],
+  "history_types": {
+    "full_candidate": 120,
+    "refresh_only": 0,
+    "missing": 0
+  },
+  "wall_counts": {
+    "25.0": {
+      "cc": 14,
+      "divide_then_plan": 14,
+      "plan_then_divide": 18
+    },
+    "100.0": {
+      "cc": 4,
+      "divide_then_plan": 0,
+      "plan_then_divide": 1
+    }
+  },
+  "means": {
+    "25.0": {
+      "cc": 4569.266947,
+      "divide_then_plan": 5139.347768,
+      "plan_then_divide": 4914.759452
+    },
+    "100.0": {
+      "cc": 2720.66447,
+      "divide_then_plan": 2586.86763,
+      "plan_then_divide": 2620.652676
+    }
+  },
+  "final_vs_m2_cells_max_abs_error": 0.0,
+  "final_mismatches": [],
+  "common_intervals": {
+    "25.0": {
+      "runs": 60,
+      "start": 1,
+      "end": 46,
+      "max_eval": 385
+    },
+    "100.0": {
+      "runs": 60,
+      "start": 1,
+      "end": 261,
+      "max_eval": 385
+    }
+  },
+  "capacity_counts": {
+    "25.0": 60,
+    "100.0": 60
+  },
+  "method_counts": {
+    "cc": 40,
+    "divide_then_plan": 40,
+    "plan_then_divide": 40
+  },
+  "source_root": "/home/ps/Desktop/Graph_planning/graph-uav-experiments",
+  "incomplete_candidate_rows": 47,
+  "output_files": {
+    "evaluation_history.csv.gz": "01d82bb695306d2a5d1305b072f93279d2c9e4daf1b685676b9ce9a5ba00d304",
+    "runs.csv": "16565f373e8babcad8a8c2a5b29b3ec3eadfcaed14d46dc9badafb6b49a2b6c1"
+  },
+  "source_hashes": {
+    "m2_cells.csv": "a68d62f6955d721e16042aab6e37eb63d9e6c0caf3d658b15b1cf5f1a06ced6f",
+    "manifest.json": "6e169c72d12525c91c10625640fe85c91d2c537ff88bf1e7aef048fe10d83889",
+    "resolved_config.json": "ac108cdda9731b10a0fb48f2a5a49df18eb725533f558fb469c690b1f6c56bb5",
+    "result_files": "5594f8bf2515c956da919f609d108a974bb1918db1f853e857ede5546d372503",
+    "result_file_count": 120
+  },
+  "readme_sha256": "d02a0e18c280d8851d4b4fe064088b6e7f667922cbd472b7110832fb06c2f78c",
+  "export_script_sha256": "c04bcd698e6a23d76c86205496855be5c91f49c92fda02396e004bd83ff0e81d"
+}
