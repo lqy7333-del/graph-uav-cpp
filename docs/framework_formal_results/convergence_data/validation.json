@@ -63,11 +63,11 @@
     "formal10_manifest.json": "50a1d29497f20c9de7e6ca084e8822ae408daeaa90823a799cab862b5b8dac09",
     "formal20_manifest.json": "cbd872bf4e3e1b3e36c1790e125739dbca58a2db1ed178075a437705e7d0f649",
     "formal10_run/rows.json": "7b724057cf49af0bd6e48163a39ab0624389fb258e329d157a9b9d7686b5f177",
-    "formal10_run_result_count": 0,
-    "formal10_run_files_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "formal10_run_result_count": 90,
+    "formal10_run_files_digest": "d41b07841f901871ed2929f983c0beba012ac5b2bd6f0fd30b56f71e31976bb2",
     "formal20_run/rows.json": "dd7ed3dc50b08c9442c5b981dc228b1c0a870c3c4cc2c40b569fa467554fcf62",
-    "formal20_run_result_count": 0,
-    "formal20_run_files_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "formal20_run_result_count": 90,
+    "formal20_run_files_digest": "78dd09b2b670e3675822102fcf8a6f734a5723e75a59439852b0b2dba6916106",
     "export_script": "d4b71f50677373e26af55a3f8c772f9e7bd023151f81eed10f7a7cccb6070f8b"
   }
 }
