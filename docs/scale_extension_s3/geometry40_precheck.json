@@ -1,0 +1,14 @@
+{
+  "fields": 40,
+  "base_seed": 2400000,
+  "max_candidates": 100,
+  "candidates_examined": 100,
+  "accepted": 0,
+  "failed": 100,
+  "seconds": 1205.5473535060883,
+  "rejection_reason_counts": {
+    "Field placement failed after 8 attempts for num_fields=40": 100
+  },
+  "panel_frozen": false,
+  "reason": "0 of 30 required valid instances in the frozen 100-candidate block; original workspace/area/tessellation rules were not changed"
+}

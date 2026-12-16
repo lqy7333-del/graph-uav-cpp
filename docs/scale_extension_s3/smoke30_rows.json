@@ -1,0 +1,53 @@
+[
+  {
+    "model": "GA_5eval",
+    "completed": true,
+    "total_time": 9234.013044938232,
+    "evals": 5,
+    "wall": 41.34487161099969,
+    "refresh_actions": 1
+  },
+  {
+    "model": "ga_initializer",
+    "completed": true,
+    "total_time": 9234.013044938232,
+    "wall": 6.972172972000408,
+    "replay_ok": true
+  },
+  {
+    "model": "A10_u1060",
+    "completed": true,
+    "total_time": 8910.91717104734,
+    "wall": 10.100367291001021,
+    "replay_ok": true,
+    "visits": 53,
+    "resupplies": 18
+  },
+  {
+    "model": "A10_u1200",
+    "completed": true,
+    "total_time": 9010.153672746308,
+    "wall": 10.425423717999365,
+    "replay_ok": true,
+    "visits": 56,
+    "resupplies": 18
+  },
+  {
+    "model": "A30_u1060",
+    "completed": true,
+    "total_time": 9037.414701410531,
+    "wall": 9.198376909000217,
+    "replay_ok": true,
+    "visits": 51,
+    "resupplies": 18
+  },
+  {
+    "model": "A30_u1200",
+    "completed": true,
+    "total_time": 9049.697169145882,
+    "wall": 10.089635377000377,
+    "replay_ok": true,
+    "visits": 55,
+    "resupplies": 18
+  }
+]

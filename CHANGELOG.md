@@ -1,3 +1,19 @@
+## 2026-12-17
+
+### S3 scale-extension formal freeze (30 fields; 40 blocked by geometry)
+
+- Seed audit rejected 2,300,000 (S2 overlap), chose 30-field block 2,500,000 and
+  the conflict-free 40-field suggested block 2,400,000.
+- 30-field panel frozen: 30 accepted of 31 candidates; seed 2,500,005 rejected for
+  polygon overlap; 30 snapshots/manifest/config/SHA256 saved.
+- 40-field precheck: 0/100 generated; all failed the unmodified 40-field tessellated
+  workspace with expected geometry placement errors. 40-field panel, smoke, controls
+  and GA queue are paused; no workspace/area/algorithm change.
+- Added GA observation-only logging (candidate wall, best-so-far, refresh action
+  traces), integrity-validating resumable queue, four-CHANet sequential controls,
+  independent 5-evaluation 30-field smoke, tests and protocol. 30-field smoke
+  completed all six methods/replays; tests: 4 S3 + 87 relevant historical passed.
+
 ## 2026-12-16
 
 ### S2 compact-scene lightweight validation

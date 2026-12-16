@@ -1,0 +1,172 @@
+{
+  "candidate_30_hits": [],
+  "candidate_40_hits": [],
+  "seed_bases": [
+    {
+      "path": "docs/episode30_generation_audit.json",
+      "key": "base_seed",
+      "value": 1300000
+    },
+    {
+      "path": "docs/episode_rollout_random_smoke_run_summary.json",
+      "key": "instance_seed_base",
+      "value": 900000000
+    },
+    {
+      "path": "docs/episode_rollout_resolved_config_random_instances.json",
+      "key": "instance_seed_base",
+      "value": 900000000
+    },
+    {
+      "path": "docs/framework_m2_payload/panel_generation_log.json",
+      "key": "base_seed",
+      "value": 1980000
+    },
+    {
+      "path": "docs/framework_m1_payload/panel_generation_log.json",
+      "key": "base_seed",
+      "value": 1970000
+    },
+    {
+      "path": "docs/nested_ga_scale_results/independent15_panel_generation_log.json",
+      "key": "base_seed",
+      "value": 1700000
+    },
+    {
+      "path": "docs/nested_ga_scale_results/independent20_panel_generation_log.json",
+      "key": "base_seed",
+      "value": 1800000
+    },
+    {
+      "path": "docs/episode30_results/new_resolved_config.json",
+      "key": "instance_seed_base",
+      "value": 1330000000
+    },
+    {
+      "path": "docs/episode30_results/new_run_summary.json",
+      "key": "instance_seed_base",
+      "value": 1330000000
+    },
+    {
+      "path": "docs/spatial_screen_s0/summary.json",
+      "key": "base_seed",
+      "value": 2050001
+    },
+    {
+      "path": "docs/spatial_screen_s0/summary.json",
+      "key": "base_seed",
+      "value": 2050001
+    },
+    {
+      "path": "docs/spatial_screen_s0/summary.json",
+      "key": "base_seed",
+      "value": 2050001
+    },
+    {
+      "path": "docs/spatial_screen_s0/summary.json",
+      "key": "base_seed",
+      "value": 2050002
+    },
+    {
+      "path": "docs/spatial_screen_s0/summary.json",
+      "key": "base_seed",
+      "value": 2050002
+    },
+    {
+      "path": "docs/spatial_screen_s0/summary.json",
+      "key": "base_seed",
+      "value": 2050002
+    },
+    {
+      "path": "docs/spatial_screen_s0/geometry_summary.json",
+      "key": "seed_base",
+      "value": 2050000
+    },
+    {
+      "path": "docs/spatial_screen_s0/geometry_summary.json",
+      "key": "base_seed",
+      "value": 2050001
+    },
+    {
+      "path": "docs/spatial_screen_s0/geometry_summary.json",
+      "key": "base_seed",
+      "value": 2050002
+    },
+    {
+      "path": "docs/chanet_component_ablation/D_run_summary.json",
+      "key": "instance_seed_base",
+      "value": 900000000
+    },
+    {
+      "path": "docs/chanet_component_ablation/C_run_summary.json",
+      "key": "instance_seed_base",
+      "value": 900000000
+    },
+    {
+      "path": "docs/chanet_component_ablation/C_resolved_config.json",
+      "key": "instance_seed_base",
+      "value": 900000000
+    },
+    {
+      "path": "docs/chanet_component_ablation/D_resolved_config.json",
+      "key": "instance_seed_base",
+      "value": 900000000
+    },
+    {
+      "path": "docs/nested_ga_independent10_seed42/panel_generation_log.json",
+      "key": "base_seed",
+      "value": 1500000
+    },
+    {
+      "path": "docs/chanet_ablation/fresh_confirm/summary.json",
+      "key": "seed_base",
+      "value": 1100000
+    },
+    {
+      "path": "docs/episode30_results/independent_eval/independent_panel_log.json",
+      "key": "base_seed",
+      "value": 1340000
+    },
+    {
+      "path": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/nested_ga/independent15/panel_generation_log.json",
+      "key": "base_seed",
+      "value": 1700000
+    },
+    {
+      "path": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/nested_ga/independent10/panel_generation_log.json",
+      "key": "base_seed",
+      "value": 1500000
+    },
+    {
+      "path": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/nested_ga/independent20/panel_generation_log.json",
+      "key": "base_seed",
+      "value": 1800000
+    }
+  ],
+  "historical_panel_blocks": [
+    {
+      "panel": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/nested_ga/independent15/panel/manifest.json",
+      "min": 1700000,
+      "max": 1700029,
+      "n": 30
+    },
+    {
+      "panel": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/nested_ga/independent30/panel/manifest.json",
+      "min": 2500000,
+      "max": 2500030,
+      "n": 30
+    },
+    {
+      "panel": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/nested_ga/independent10/panel/manifest.json",
+      "min": 1500000,
+      "max": 1500029,
+      "n": 30
+    },
+    {
+      "panel": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/nested_ga/independent20/panel/manifest.json",
+      "min": 1800000,
+      "max": 1800029,
+      "n": 30
+    }
+  ]
+}

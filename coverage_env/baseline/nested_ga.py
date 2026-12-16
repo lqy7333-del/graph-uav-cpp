@@ -92,7 +92,7 @@ def replay(initial, trace, expected_time, max_steps=500):
 
 
 class NestedGA:
-    def __init__(self, initial, config=GAConfig()):
+    def __init__(self, initial, config=GAConfig(), *, record_refresh_actions=False):
         # Caller supplies a reset, fixed instance. Never reset/re-generate during search.
         if initial.get_summary()['execution_count'] != 0:
             raise ValueError('Expected initial, unexecuted environment')
@@ -106,6 +106,8 @@ class NestedGA:
         self.started = None
         self.inner_records = []
         self.outer_records = []
+        self.refresh_records = []
+        self.record_refresh_actions = bool(record_refresh_actions)
         self._generation = None
         self._candidate = None
 
@@ -116,6 +118,7 @@ class NestedGA:
         if self.evaluations >= self.config.max_evaluations or self.expired():
             return None
         self.evaluations += 1  # failed/partial candidates consume budget too
+        candidate_started = time.monotonic()
         env = deepcopy(self.initial)
         trace, used_keys = [], []
         cursor = 0
@@ -177,15 +180,24 @@ class NestedGA:
                       fallback_steps=fallback, fallback_sources=fallback_sources,
                       label=label, generation=self._generation, candidate=self._candidate)
         previous = self.incumbent['cost'] if self.incumbent else None
-        if complete and (self.incumbent is None or result['cost'] < self.incumbent['cost']):
+        improved = bool(complete and (previous is None or result['cost'] < previous))
+        if improved:
             self.incumbent = deepcopy(result)
+            if self.record_refresh_actions:
+                self.refresh_records.append(dict(evaluation=self.evaluations,
+                    seconds=time.monotonic()-self.started, candidate_time_s=time.monotonic()-candidate_started,
+                    cost=result['cost'], label=label, generation=self._generation,
+                    candidate=self._candidate, actions=deepcopy(result['actions'])))
+        candidate_time=time.monotonic()-candidate_started
         best_source = self.incumbent.get('label') if self.incumbent else None
         self.history.append(dict(evaluation=self.evaluations, seconds=time.monotonic()-self.started,
+                                 candidate_time_s=candidate_time,
                                  completed=bool(complete), cost=result['cost'], reason=reason,
                                  fallback_steps=fallback, skipped_slots=skipped, steps=len(trace),
                                  fallback_sources=fallback_sources, generation=self._generation,
                                  candidate=self._candidate, improved=bool(complete and (previous is None or result['cost'] < previous)),
                                  best=self.incumbent['cost'] if self.incumbent else None,
+                                 best_so_far_s=self.incumbent['cost'] if self.incumbent else None,
                                  best_source=best_source, label=label))
         return result
 
@@ -298,6 +310,7 @@ class NestedGA:
         verified = replay(self.initial, self.incumbent['actions'], self.incumbent['cost'], self.config.max_steps)
         return dict(config=asdict(self.config), baseline=baseline, best=self.incumbent,
                     evaluations=self.evaluations, transitions=self.transitions, history=self.history,
+                    refresh_records=self.refresh_records,
                     inner_quotas=self.inner_records, outer_records=self.outer_records,
                     outer_generations_completed=sum(1 for g in self.outer_records if g['completed_round']),
                     outer_generations_attempted=len(self.outer_records),
