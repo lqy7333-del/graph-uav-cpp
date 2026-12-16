@@ -1,0 +1,12 @@
+/home/ps/Desktop/Graph_planning/graph-uav-cpp/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+{"map": "G1", "pair": 2, "seed": 2300122, "completed": true, "evals": 55, "outer": 3, "wall": 243.65325348699844, "cost": 5635.214317778983, "term": "evaluation_limit", "target": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/spatial_screen_s2/raw/S2_G1_2_GA.json"}
+{"map": "G1", "pair": 1, "seed": 2300092, "completed": true, "evals": 55, "outer": 3, "wall": 247.1494832390017, "cost": 6198.813297451057, "term": "evaluation_limit", "target": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/spatial_screen_s2/raw/S2_G1_1_GA.json"}
+{"map": "G0", "pair": 2, "seed": 2200001, "completed": true, "evals": 55, "outer": 3, "wall": 248.26098842300053, "cost": 5200.554573777375, "term": "evaluation_limit", "target": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/spatial_screen_s2/raw/S2_G0_2_GA.json"}
+{"map": "G1", "pair": 3, "seed": 2300195, "completed": true, "evals": 55, "outer": 3, "wall": 309.55955991299925, "cost": 7361.23394698379, "term": "evaluation_limit", "target": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/spatial_screen_s2/raw/S2_G1_3_GA.json"}
+{"map": "G0", "pair": 2, "seed": 2200001, "completed": true, "cost": 5244.830311250977, "wall": 5.360481892999815, "target": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/spatial_screen_s2/raw/S2_G0_2_CHANet.json"}
+{"map": "G0", "pair": 3, "seed": 2200002, "completed": true, "cost": 6246.806686278346, "wall": 5.059567942000285, "target": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/spatial_screen_s2/raw/S2_G0_3_CHANet.json"}
+{"map": "G1", "pair": 1, "seed": 2300092, "completed": true, "cost": 6153.858891427967, "wall": 5.180689943001198, "target": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/spatial_screen_s2/raw/S2_G1_1_CHANet.json"}
+{"map": "G1", "pair": 2, "seed": 2300122, "completed": true, "cost": 5669.897582108919, "wall": 4.885493341000256, "target": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/spatial_screen_s2/raw/S2_G1_2_CHANet.json"}
+{"map": "G1", "pair": 3, "seed": 2300195, "completed": true, "cost": 7074.39877448202, "wall": 5.439342143999966, "target": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/spatial_screen_s2/raw/S2_G1_3_CHANet.json"}
+TOTAL 579.8930745124817

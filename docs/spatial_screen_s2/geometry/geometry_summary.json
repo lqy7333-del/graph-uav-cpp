@@ -1,0 +1,58 @@
+{
+  "g0_seeds": [
+    2200000,
+    2200001,
+    2200002
+  ],
+  "g1_seed_range": [
+    2300000,
+    2300499
+  ],
+  "g1_valid_count": 91,
+  "g1_rejection_reasons": {
+    "compact_nn": 154,
+    "area_mix": 339,
+    "large_task": 66,
+    "cv": 239,
+    "multi_small": 31,
+    "no_overlap": 2,
+    "compact_80": 1
+  },
+  "matching_threshold": 0.05,
+  "seed_collision_hits": [],
+  "geometry_seconds": 112.93546986579895,
+  "pairs": [
+    {
+      "pair": 1,
+      "G0_seed": 2200000,
+      "G1_seed": 2300092,
+      "task_G0": 227700.0,
+      "task_G1": 227800.0,
+      "rel_area_diff": 0.0004391743522178305,
+      "payload_G0": 14,
+      "payload_G1": 14
+    },
+    {
+      "pair": 2,
+      "G0_seed": 2200001,
+      "G1_seed": 2300122,
+      "task_G0": 190300.0,
+      "task_G1": 195500.0,
+      "rel_area_diff": 0.027325275880189175,
+      "payload_G0": 12,
+      "payload_G1": 12
+    },
+    {
+      "pair": 3,
+      "G0_seed": 2200002,
+      "G1_seed": 2300195,
+      "task_G0": 235000.0,
+      "task_G1": 235000.0,
+      "rel_area_diff": 0.0,
+      "payload_G0": 15,
+      "payload_G1": 15
+    }
+  ],
+  "fields": [],
+  "notes": "G1 filters are geometry/action only; no solver run before selection."
+}

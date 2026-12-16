@@ -1,0 +1,668 @@
+{
+  "map": "G0",
+  "pair": 1,
+  "seed": 2200000,
+  "solver": "CHANet",
+  "checkpoint": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/episode10/formal_random_instances_s42/ckpt_update_1060.pt",
+  "model_sha256": "82d67f410750cc525e1a9d23a9a542bea3bdd51ce789669cd16067818d70bc14",
+  "greedy": true,
+  "result": {
+    "completed": true,
+    "termination_reason": "mission_complete",
+    "steps": 35,
+    "failed_steps": 0,
+    "failure_reasons": [],
+    "energy_violations": 0,
+    "payload_violations": 0,
+    "total_time": 6830.091303855286,
+    "time_work_base": 2819.099279361103,
+    "time_nonwork_base": 3317.2010478891475,
+    "time_maneuver_extra": 693.7909766050361,
+    "time_service": 0.0,
+    "time_resupply_or_return": 1165.8378447904463,
+    "time_closure_error": 0.0,
+    "maneuver_share": 0.10157858010088702,
+    "total_distance": 49090.402618002016,
+    "coverage_ratio": 1.0,
+    "total_energy": 8481.232209440162,
+    "resupplies": 13,
+    "visits": 35,
+    "returned_to_depot": true,
+    "remaining_energy": 985.3450423176253,
+    "steps_timed": 35,
+    "mask_seconds": 0.1238183880050201,
+    "infer_seconds": 1.4639824239784502,
+    "mask_ms_per_step": 3.53766822871486,
+    "infer_ms_per_step": 41.82806925652715,
+    "actions": [
+      {
+        "field_id": "field-16",
+        "entry_boundary_id": "B3",
+        "exit_boundary_id": "B2"
+      },
+      {
+        "field_id": "field-17",
+        "entry_boundary_id": "B1",
+        "exit_boundary_id": "B0"
+      },
+      {
+        "field_id": "field-17",
+        "entry_boundary_id": "B3",
+        "exit_boundary_id": "B0"
+      },
+      {
+        "field_id": "field-8",
+        "entry_boundary_id": "B3",
+        "exit_boundary_id": "B2"
+      },
+      {
+        "field_id": "field-1",
+        "entry_boundary_id": "B1",
+        "exit_boundary_id": "B1"
+      },
+      {
+        "field_id": "field-7",
+        "entry_boundary_id": "B1",
+        "exit_boundary_id": "B2"
+      },
+      {
+        "field_id": "field-7",
+        "entry_boundary_id": "B3",
+        "exit_boundary_id": "B2"
+      },
+      {
+        "field_id": "field-17",
+        "entry_boundary_id": "B1",
+        "exit_boundary_id": "B0"
+      },
+      {
+        "field_id": "field-13",
+        "entry_boundary_id": "B2",
+        "exit_boundary_id": "B2"
+      },
+      {
+        "field_id": "field-14",
+        "entry_boundary_id": "B1",
+        "exit_boundary_id": "B2"
+      },
+      {
+        "field_id": "field-14",
+        "entry_boundary_id": "B3",
+        "exit_boundary_id": "B2"
+      },
+      {
+        "field_id": "field-15",
+        "entry_boundary_id": "B2",
+        "exit_boundary_id": "B3"
+      },
+      {
+        "field_id": "field-17",
+        "entry_boundary_id": "B3",
+        "exit_boundary_id": "B0"
+      },
+      {
+        "field_id": "field-20",
+        "entry_boundary_id": "B2",
+        "exit_boundary_id": "B2"
+      },
+      {
+        "field_id": "field-15",
+        "entry_boundary_id": "B0",
+        "exit_boundary_id": "B3"
+      },
+      {
+        "field_id": "field-15",
+        "entry_boundary_id": "B4",
+        "exit_boundary_id": "B3"
+      },
+      {
+        "field_id": "field-12",
+        "entry_boundary_id": "B2",
+        "exit_boundary_id": "B2"
+      },
+      {
+        "field_id": "field-19",
+        "entry_boundary_id": "B2",
+        "exit_boundary_id": "B3"
+      },
+      {
+        "field_id": "field-5",
+        "entry_boundary_id": "B2",
+        "exit_boundary_id": "B2"
+      },
+      {
+        "field_id": "field-6",
+        "entry_boundary_id": "B2",
+        "exit_boundary_id": "B0"
+      },
+      {
+        "field_id": "field-19",
+        "entry_boundary_id": "B3",
+        "exit_boundary_id": "B3"
+      },
+      {
+        "field_id": "field-11",
+        "entry_boundary_id": "B3",
+        "exit_boundary_id": "B2"
+      },
+      {
+        "field_id": "field-11",
+        "entry_boundary_id": "B2",
+        "exit_boundary_id": "B2"
+      },
+      {
+        "field_id": "field-6",
+        "entry_boundary_id": "B0",
+        "exit_boundary_id": "B0"
+      },
+      {
+        "field_id": "field-4",
+        "entry_boundary_id": "B2",
+        "exit_boundary_id": "B2"
+      },
+      {
+        "field_id": "field-6",
+        "entry_boundary_id": "B1",
+        "exit_boundary_id": "B0"
+      },
+      {
+        "field_id": "field-3",
+        "entry_boundary_id": "B2",
+        "exit_boundary_id": "B2"
+      },
+      {
+        "field_id": "field-10",
+        "entry_boundary_id": "B2",
+        "exit_boundary_id": "B2"
+      },
+      {
+        "field_id": "field-3",
+        "entry_boundary_id": "B3",
+        "exit_boundary_id": "B2"
+      },
+      {
+        "field_id": "field-3",
+        "entry_boundary_id": "B2",
+        "exit_boundary_id": "B2"
+      },
+      {
+        "field_id": "field-2",
+        "entry_boundary_id": "B2",
+        "exit_boundary_id": "B2"
+      },
+      {
+        "field_id": "field-3",
+        "entry_boundary_id": "B1",
+        "exit_boundary_id": "B2"
+      },
+      {
+        "field_id": "field-9",
+        "entry_boundary_id": "B1",
+        "exit_boundary_id": "B1"
+      },
+      {
+        "field_id": "field-18",
+        "entry_boundary_id": "B2",
+        "exit_boundary_id": "B2"
+      },
+      {
+        "field_id": "field-9",
+        "entry_boundary_id": "B2",
+        "exit_boundary_id": "B3"
+      }
+    ],
+    "state_summaries": [
+      {
+        "step": 0,
+        "uav_position": [
+          412.7562651523622,
+          -378.5335872042924
+        ],
+        "heading": null,
+        "energy": 1500.0,
+        "payload": 50.0,
+        "coverage": null
+      },
+      {
+        "step": 1,
+        "uav_position": [
+          220.5547556015047,
+          -91.43196620011813
+        ],
+        "heading": [
+          -0.15000206524691426,
+          -0.9886856833299754
+        ],
+        "energy": 1150.2010294787324,
+        "payload": 16.4,
+        "coverage": null
+      },
+      {
+        "step": 2,
+        "uav_position": [
+          402.1956326045156,
+          -223.9875922419496
+        ],
+        "heading": [
+          0.1500020652354841,
+          0.9886856833317096
+        ],
+        "energy": 977.1933056548637,
+        "payload": 0.4999999999999982,
+        "coverage": null
+      },
+      {
+        "step": 3,
+        "uav_position": [
+          412.7562651523622,
+          -378.5335872042924
+        ],
+        "heading": null,
+        "energy": 1500.0,
+        "payload": 50.0,
+        "coverage": null
+      },
+      {
+        "step": 4,
+        "uav_position": [
+          12.192499975331941,
+          -163.294284507992
+        ],
+        "heading": [
+          -0.15000206524394596,
+          -0.9886856833304258
+        ],
+        "energy": 1167.0802365003306,
+        "payload": 18.5,
+        "coverage": null
+      },
+      {
+        "step": 5,
+        "uav_position": [
+          26.9892871171875,
+          20.701894374700757
+        ],
+        "heading": [
+          0.9886856833303234,
+          -0.15000206524462098
+        ],
+        "energy": 1004.3319709536644,
+        "payload": 3.1999999999999993,
+        "coverage": null
+      },
+      {
+        "step": 6,
+        "uav_position": [
+          412.7562651523622,
+          -378.5335872042924
+        ],
+        "heading": null,
+        "energy": 1500.0,
+        "payload": 50.0,
+        "coverage": null
+      },
+      {
+        "step": 7,
+        "uav_position": [
+          44.617972135098164,
+          51.44018812091748
+        ],
+        "heading": [
+          -0.1500020652520898,
+          -0.9886856833291902
+        ],
+        "energy": 981.2806561257555,
+        "payload": 1.1000000000000014,
+        "coverage": null
+      },
+      {
+        "step": 8,
+        "uav_position": [
+          412.7562651523622,
+          -378.5335872042924
+        ],
+        "heading": null,
+        "energy": 1500.0,
+        "payload": 50.0,
+        "coverage": null
+      },
+      {
+        "step": 9,
+        "uav_position": [
+          273.35805386474135,
+          245.72394694604404
+        ],
+        "heading": [
+          -0.1500020652432305,
+          -0.9886856833305343
+        ],
+        "energy": 1012.5583817356088,
+        "payload": 5.0,
+        "coverage": null
+      },
+      {
+        "step": 10,
+        "uav_position": [
+          412.7562651523622,
+          -378.5335872042924
+        ],
+        "heading": null,
+        "energy": 1500.0,
+        "payload": 50.0,
+        "coverage": null
+      },
+      {
+        "step": 11,
+        "uav_position": [
+          246.1050481252622,
+          99.10133130381838
+        ],
+        "heading": [
+          -0.15000206524075094,
+          -0.9886856833309106
+        ],
+        "energy": 984.7284404994838,
+        "payload": 0.7999999999999972,
+        "coverage": null
+      },
+      {
+        "step": 12,
+        "uav_position": [
+          412.7562651523622,
+          -378.5335872042924
+        ],
+        "heading": null,
+        "energy": 1500.0,
+        "payload": 50.0,
+        "coverage": null
+      },
+      {
+        "step": 13,
+        "uav_position": [
+          212.19564491988658,
+          -164.06996019521256
+        ],
+        "heading": [
+          0.30075540909638815,
+          0.953701307485349
+        ],
+        "energy": 1413.918880247977,
+        "payload": 44.0,
+        "coverage": null
+      },
+      {
+        "step": 14,
+        "uav_position": [
+          591.2166987781235,
+          102.09133135850746
+        ],
+        "heading": [
+          -1.3037135333214825e-11,
+          -1.0
+        ],
+        "energy": 1051.5998486531207,
+        "payload": 9.5,
+        "coverage": null
+      },
+      {
+        "step": 15,
+        "uav_position": [
+          412.7562651523622,
+          -378.5335872042924
+        ],
+        "heading": null,
+        "energy": 1500.0,
+        "payload": 50.0,
+        "coverage": null
+      },
+      {
+        "step": 16,
+        "uav_position": [
+          329.7104510517402,
+          43.92255135798729
+        ],
+        "heading": [
+          -0.4501136219161984,
+          -0.8929712914564957
+        ],
+        "energy": 1337.0248033834318,
+        "payload": 37.1,
+        "coverage": null
+      },
+      {
+        "step": 17,
+        "uav_position": [
+          484.5829589596999,
+          295.05369597918354
+        ],
+        "heading": [
+          -0.1500020652436059,
+          -0.9886856833304775
+        ],
+        "energy": 1041.247192193539,
+        "payload": 9.5,
+        "coverage": null
+      },
+      {
+        "step": 18,
+        "uav_position": [
+          412.7562651523622,
+          -378.5335872042924
+        ],
+        "heading": null,
+        "energy": 1500.0,
+        "payload": 50.0,
+        "coverage": null
+      },
+      {
+        "step": 19,
+        "uav_position": [
+          89.43140785785577,
+          345.79872227286626
+        ],
+        "heading": [
+          -0.15000206524876555,
+          -0.9886856833296945
+        ],
+        "energy": 1025.6857672413578,
+        "payload": 7.100000000000001,
+        "coverage": null
+      },
+      {
+        "step": 20,
+        "uav_position": [
+          412.7562651523622,
+          -378.5335872042924
+        ],
+        "heading": null,
+        "energy": 1500.0,
+        "payload": 50.0,
+        "coverage": null
+      },
+      {
+        "step": 21,
+        "uav_position": [
+          596.149724050994,
+          451.48935268521564
+        ],
+        "heading": [
+          0.9997924569998529,
+          0.020372602342300542
+        ],
+        "energy": 1041.7617850614643,
+        "payload": 8.899999999999999,
+        "coverage": null
+      },
+      {
+        "step": 22,
+        "uav_position": [
+          412.7562651523622,
+          -378.5335872042924
+        ],
+        "heading": null,
+        "energy": 1500.0,
+        "payload": 50.0,
+        "coverage": null
+      },
+      {
+        "step": 23,
+        "uav_position": [
+          326.97505494180785,
+          434.8186919268921
+        ],
+        "heading": [
+          -0.15000206523476076,
+          -0.9886856833318193
+        ],
+        "energy": 985.4450399880313,
+        "payload": 3.1999999999999957,
+        "coverage": null
+      },
+      {
+        "step": 24,
+        "uav_position": [
+          412.7562651523622,
+          -378.5335872042924
+        ],
+        "heading": null,
+        "energy": 1500.0,
+        "payload": 50.0,
+        "coverage": null
+      },
+      {
+        "step": 25,
+        "uav_position": [
+          101.85846173529352,
+          427.70726290335153
+        ],
+        "heading": [
+          -0.15000206524559132,
+          -0.9886856833301763
+        ],
+        "energy": 1047.2470674854333,
+        "payload": 10.100000000000001,
+        "coverage": null
+      },
+      {
+        "step": 26,
+        "uav_position": [
+          252.56248927202205,
+          308.3142619552486
+        ],
+        "heading": [
+          0.19501390840620136,
+          -0.9808004769208352
+        ],
+        "energy": 954.2947048431959,
+        "payload": 1.4000000000000004,
+        "coverage": null
+      },
+      {
+        "step": 27,
+        "uav_position": [
+          412.7562651523622,
+          -378.5335872042924
+        ],
+        "heading": null,
+        "energy": 1500.0,
+        "payload": 50.0,
+        "coverage": null
+      },
+      {
+        "step": 28,
+        "uav_position": [
+          317.0947750138887,
+          533.9991114664718
+        ],
+        "heading": [
+          -0.15000206524285745,
+          -0.9886856833305909
+        ],
+        "energy": 1106.3014301570486,
+        "payload": 17.299999999999997,
+        "coverage": null
+      },
+      {
+        "step": 29,
+        "uav_position": [
+          113.551464033309,
+          505.03342819727914
+        ],
+        "heading": [
+          -0.15000206525013687,
+          -0.9886856833294865
+        ],
+        "energy": 928.2126805390631,
+        "payload": 0.49999999999999645,
+        "coverage": null
+      },
+      {
+        "step": 30,
+        "uav_position": [
+          412.7562651523622,
+          -378.5335872042924
+        ],
+        "heading": null,
+        "energy": 1500.0,
+        "payload": 50.0,
+        "coverage": null
+      },
+      {
+        "step": 31,
+        "uav_position": [
+          122.77000744262556,
+          565.5383375818944
+        ],
+        "heading": [
+          -0.1500020652428947,
+          -0.9886856833305853
+        ],
+        "energy": 1085.195479294521,
+        "payload": 15.199999999999996,
+        "coverage": null
+      },
+      {
+        "step": 32,
+        "uav_position": [
+          207.95320302253822,
+          490.71092302667506
+        ],
+        "heading": [
+          -0.15000206525013152,
+          -0.9886856833294874
+        ],
+        "energy": 948.9190309590643,
+        "payload": 3.1999999999999957,
+        "coverage": null
+      },
+      {
+        "step": 33,
+        "uav_position": [
+          412.7562651523622,
+          -378.5335872042924
+        ],
+        "heading": null,
+        "energy": 1500.0,
+        "payload": 50.0,
+        "coverage": null
+      },
+      {
+        "step": 34,
+        "uav_position": [
+          596.1497240512078,
+          682.1976229645375
+        ],
+        "heading": [
+          1.0,
+          -8.17396791216981e-12
+        ],
+        "energy": 1257.306573200766,
+        "payload": 33.2,
+        "coverage": null
+      }
+    ]
+  },
+  "wall_seconds": 5.928672895999625,
+  "snapshot": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/spatial_screen_s2/geometry/S2_G0_1.pkl",
+  "snapshot_sha256": "aab1d80dc98fc6fe0917a75f1c0d1f6ba0d1e6a8d6a037dd4598f087f177b5cb"
+}

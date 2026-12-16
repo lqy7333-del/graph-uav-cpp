@@ -1,0 +1,20 @@
+{
+  "ga_searches": 6,
+  "chanet_episodes": 6,
+  "ga_candidate_evaluations": 330,
+  "ga_outer_rounds": 3,
+  "ga_search_wall_seconds": 1563.9778069420026,
+  "ga_solve_wall_seconds": 1592.1900604799957,
+  "chanet_wall_seconds": 31.854248159001145,
+  "formal_queue_wall_seconds": 1624.0443086389969,
+  "geometry_seconds": 112.93546986579895,
+  "model": "ckpt_update_1060.pt",
+  "model_sha256": "82d67f410750cc525e1a9d23a9a542bea3bdd51ce789669cd16067818d70bc14",
+  "all_completed": true,
+  "all_evaluation_limit": true,
+  "aborted_or_invalid_attempts": [
+    "G0_p1 47-eval wall240 aborted",
+    "one G1_p2 GA on wrong G0 snapshot (55 eval) archived"
+  ],
+  "formal_wall_with_aborted_known_seconds": 2112.284405407998
+}

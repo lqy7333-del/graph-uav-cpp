@@ -1,0 +1,5 @@
+/home/ps/Desktop/Graph_planning/graph-uav-cpp/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+{"map": "G0", "pair": 2, "seed": 2200001, "completed": true, "evals": 55, "outer": 3, "wall": 247.93455804100086, "cost": 5200.554573777375, "term": "evaluation_limit", "target": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/spatial_screen_s2/raw/S2_G0_2_GA.json"}
+{"map": "G0", "pair": 2, "seed": 2300122, "completed": true, "evals": 55, "outer": 3, "wall": 248.18010316299842, "cost": 5200.554573777375, "term": "evaluation_limit", "target": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/spatial_screen_s2/raw/S2_G0_2_GA.json"}
+{"map": "G0", "pair": 3, "seed": 2200002, "completed": true, "evals": 55, "outer": 3, "wall": 255.87420135699722, "cost": 6572.572192465986, "term": "evaluation_limit", "target": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/spatial_screen_s2/raw/S2_G0_3_GA.json"}

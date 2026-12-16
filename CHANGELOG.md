@@ -1,5 +1,21 @@
 ## 2026-12-16
 
+### S2 compact-scene lightweight validation
+
+- Replayed 12 stored S2 traces (6 20-field maps x GA/CHANet) with zero errors and
+  closed A/B ledgers (max distance 3.6e-11 m; A/B extra 1.8e-12 s).
+- G1 generated with 91/500 geometry-valid candidates; three matched pairs frozen
+  before solver runs under equal 55-evaluation GA budgets (330 evaluations) and six
+  u1060 greedy episodes.
+- Mean T_extra saving fell 136.8 -> 78.6 s; 0/3 pairs expanded; mean relative
+  improvement 3.55% -> 1.69% (-1.86 pp). G1 CHANet still better on average, 2/3.
+- The new scene amplified return and exit-connector advantages but amplified the
+  complete inter-field disadvantage more; G1 was not uniformly more compact/closer
+  than matched G0.
+- Disclosed implementation history: one 240 s/47-evaluation aborted first attempt
+  and one wrong-snapshot invalid G1 run; both archived and excluded from six valid
+  formal rows. New S2 scripts, geometry, plots, CSV/JSON and tests included.
+
 ### S1 formal trajectory mechanism analysis
 
 - Replayed 360 stored traces (90 formal 10/15/20-field instances × GA final/initializer,

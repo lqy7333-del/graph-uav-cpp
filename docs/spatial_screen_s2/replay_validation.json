@@ -1,0 +1,11 @@
+{
+  "traces": 12,
+  "completed": 12,
+  "errors": 0,
+  "max_total_time_error": 0.0,
+  "max_A_closure": 3.637978807091713e-11,
+  "max_B_closure": 3.637978807091713e-11,
+  "max_A_B": 1.8189894035458565e-12,
+  "wall_seconds": 1624.0443086389969,
+  "regenerated": 0
+}
