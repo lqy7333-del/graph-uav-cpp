@@ -1,0 +1,58 @@
+{
+  "base_commit": "781920e7d1f0234c65dca74e1307a8923491248d",
+  "branch": "codex/framework-baselines",
+  "model_path": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/episode10/formal_random_instances_s42/ckpt_update_1060.pt",
+  "model_sha256": "82d67f410750cc525e1a9d23a9a542bea3bdd51ce789669cd16067818d70bc14",
+  "files": {
+    "PROTOCOL.md": "015005058df1a801b6bbaa9a198513f353913bbae2d7b080da20f7b3bf333983",
+    "README.md": "36dfb283841389bccec5f7cfbc66e31ba180d3ff7f8b5f97e72e2256c2121f49",
+    "chanet_smoke.log": "a40b00b8a9b284d5c018ce8e5d23980efc62ff2720931eacfb4ef928bb64cbf8",
+    "classified_runs.json": "d23c213cd59783b8ac992c230fa42c0fde205bc272250e1916c5ba8821266b26",
+    "classify.log": "ce15d3c81e501d989d5e40ae7bcec12ccff81c397b4e07faca3632ae33609828",
+    "delta_questions.csv": "7017a27467a1442fcccbf6252d6d13b81bb3105abdc94cb121e381b3a1f2276a",
+    "flight_segments.csv": "4a37ff0c291a5d2f3b8eda1e7b096fedb32e77f0bf121dc7014896d29ecb6049",
+    "ga_candidate_history.csv": "2a191dee187091318f9c4677fed9d6e7c186c8964ed397fdb1e120ca06d13421",
+    "ga_smoke.log": "15969398fe0aa5d2ebe92b56ea7c471c6b8aab7dbd1c148da75299b24a302b49",
+    "geometry.log": "608498979554bc2998883dee3b4d0f1d8ef311814d171cba2d2be12cf6d7e664",
+    "geometry_summary.json": "256b30dbaa704298b83bcf0be856439409e9d0fe2131071c728ecad972502b36",
+    "geometry_table.csv": "f91f54a588a11cf7c121f0f25618fe1f55c36f0a7800d41cbcce0f3344411541",
+    "initialization.csv": "7937efe1352c18efdca309d682cf489ae4d04901407cf3979185d339743e82f8",
+    "report.log": "cdaf1ff8e054a290266fc7a536fc2eb8df0bc1e9da9919e2d672b96d34e11b30",
+    "search.log": "95c37aaef1890719d7c58a969e739e0085066709482aba7eb0a519b8abc6cc08",
+    "summary.json": "11beb7194e2ac29b2e84fc3976ce8262f13188bbd4aaec220a9612f4e79197a9",
+    "table1_overall.csv": "b0bde43bc827ba6edde21837bcc710f86bcea8663c0b1b41dc5daaa37c2174ca",
+    "table2_sources.csv": "ea7ecd4404504d44ef10fc4a34c5916f606c54e56ce9c4495ff1cbe953eedcb9",
+    "table3_behavior.csv": "caa996723eb2f84731f57738f833e1ff9645fefab13760261ffc91b868b49f87",
+    "tests.log": "ed4e09caf2c123cc998a4a054db510aefa9991486486560067423d72e1530bca"
+  },
+  "raw": {
+    "S0M1_S1_CHANet.json": "8900712fb60efd328962d052db617ed8856d6182d584edd6efaf6c328cdd7a4d",
+    "S0M1_S1_GA.json": "861f327a48beaa3e1f288aef1d8a9a75741c7f6f0e1de9769ff239a5b1d2302b",
+    "S0M1_S2_CHANet.json": "82dc4f1c9875977d06349bb144785c109ec4e62652f246c8a17d74bd05e7c36f",
+    "S0M1_S2_GA.json": "ff773036801e4744bed623013dbe188f4abc2f9e2a471e1835c80e9ac8e018e2",
+    "S0M1_S3_CHANet.json": "c669bb77cf4b4bea6150f6fa8f8a4f50a77ff7449d61656a8d53bf9c297d42e0",
+    "S0M1_S3_GA.json": "ecac4aa23d660aecc916ecdd1591b34321fe7d43f0aa47c3ed08d71bef4e622f",
+    "S0M2_S1_CHANet.json": "9e7bc69599ab745745d9f96bfb148a27940391b3daf9030935a65e354df1286b",
+    "S0M2_S1_GA.json": "a7c635a0c5d57fe009efd1e395b092e2af6e6be15db24f1b73b7d31cbde24382",
+    "S0M2_S2_CHANet.json": "d488955b1cc6cfeb78185cb03698395ae2ad92466757b6171758cd9ae3e7309d",
+    "S0M2_S2_GA.json": "69ada84d8bb76993b3ad1fb4a433aa0b29e546c2fb523cf48b97d5e795af8c5b",
+    "S0M2_S3_CHANet.json": "ae86bda9b7b1de5321b594c8c4ce49bdb93ebc612e3d587feed4371c677b3d54",
+    "S0M2_S3_GA.json": "fd3083267e5af13031e0019af7f4970e46872b3bbb769f7597b7c7acc427aebc",
+    "search_summary.json": "8edc70bdc218e5e7c0f9c62ce7424571feaec8effd3f2ba6e67eaf8a7f4a9c19"
+  },
+  "snapshots": {
+    "S0M1_S1.pkl": "6831e350ceb2f1491d3a0225aa33df60101dcc668fd8303a6ba7a59d1b75f274",
+    "S0M1_S2.pkl": "83db9292eaef4b48970ba5eb0637729531f0181478cd0e1dde75e35cfb2978a4",
+    "S0M1_S3.pkl": "c6262d520192c64cbc84fd66e42ba737f07862a17425dca660639ad21dfb4e18",
+    "S0M2_S1.pkl": "dd9d8913dce023bcbefd33f4f9457a3f41c5759cc7897e4da8c790806d46d2ef",
+    "S0M2_S2.pkl": "80899c3ca06a852dd15b19424bbedeb9fa15fdb54da76df80d95a4b494f164cb",
+    "S0M2_S3.pkl": "10ce58e304ddf29918be5a7aad1fa85e178e1a5e530d6b5574c0d3d1b44e8ded"
+  },
+  "code": {
+    "scripts/maneuver_time/s0_geometry.py": "4925e389af40ac0c7e1b0e3f296c1b9d1bc95196f8e07c437866a2e8cf9c0cc3",
+    "scripts/maneuver_time/s0_search.py": "13e0ca42caa2317dabeabd2598c743a4a105fd0924603754777217f0d273aef1",
+    "scripts/maneuver_time/s0_classify.py": "4c78e6a024d00f5a37fc796026e6c598e85fc07ff4e658aa3d8548cb46f96226",
+    "scripts/maneuver_time/s0_report.py": "4d04e724e8d518b7bd0b732fe7630c54e652eccc52b255dc5476406cd25f4c46",
+    "coverage_env/tests/test_s0_spatial_screen.py": "3d71d21e3e3a85f98352bd7be0eb58b9f837315cb9e7ffef33b157cf278968b7"
+  }
+}

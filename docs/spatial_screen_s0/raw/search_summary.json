@@ -1,0 +1,154 @@
+{
+  "code_sha": "781920e7d1f0234c65dca74e1307a8923491248d",
+  "model_path": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/episode10/formal_random_instances_s42/ckpt_update_1060.pt",
+  "model_sha256": "82d67f410750cc525e1a9d23a9a542bea3bdd51ce789669cd16067818d70bc14",
+  "ga_config": {
+    "outer_population": 3,
+    "outer_generations": 3,
+    "inner_population": 3,
+    "inner_generations": 2,
+    "max_evaluations": 55,
+    "wall_seconds": 240,
+    "max_steps": 500,
+    "seed": 42
+  },
+  "order": [
+    "S0M1_S1_GA",
+    "S0M1_S1_CHANet",
+    "S0M1_S2_GA",
+    "S0M1_S2_CHANet",
+    "S0M1_S3_GA",
+    "S0M1_S3_CHANet",
+    "S0M2_S1_GA",
+    "S0M2_S1_CHANet",
+    "S0M2_S2_GA",
+    "S0M2_S2_CHANet",
+    "S0M2_S3_GA",
+    "S0M2_S3_CHANet"
+  ],
+  "started": 1797416804.7077868,
+  "runs": [
+    {
+      "map": "S0M1",
+      "scene": "S1",
+      "solver": "GA",
+      "completed": true,
+      "evaluations": 55,
+      "outer_rounds": 3,
+      "search_seconds": 77.43915177899999,
+      "total_time": 2779.393906338262
+    },
+    {
+      "map": "S0M1",
+      "scene": "S1",
+      "solver": "CHANet",
+      "completed": true,
+      "evaluations": null,
+      "outer_rounds": null,
+      "wall_seconds": 1.5791765650001253,
+      "total_time": 2700.8847688986416
+    },
+    {
+      "map": "S0M1",
+      "scene": "S2",
+      "solver": "GA",
+      "completed": true,
+      "evaluations": 55,
+      "outer_rounds": 3,
+      "search_seconds": 77.71928701600018,
+      "total_time": 2984.8447236709144
+    },
+    {
+      "map": "S0M1",
+      "scene": "S2",
+      "solver": "CHANet",
+      "completed": true,
+      "evaluations": null,
+      "outer_rounds": null,
+      "wall_seconds": 1.2812071230000583,
+      "total_time": 3047.533116989416
+    },
+    {
+      "map": "S0M1",
+      "scene": "S3",
+      "solver": "GA",
+      "completed": true,
+      "evaluations": 55,
+      "outer_rounds": 3,
+      "search_seconds": 71.38343811499999,
+      "total_time": 2866.3785048587956
+    },
+    {
+      "map": "S0M1",
+      "scene": "S3",
+      "solver": "CHANet",
+      "completed": true,
+      "evaluations": null,
+      "outer_rounds": null,
+      "wall_seconds": 1.3794957710001654,
+      "total_time": 2900.973504427711
+    },
+    {
+      "map": "S0M2",
+      "scene": "S1",
+      "solver": "GA",
+      "completed": true,
+      "evaluations": 55,
+      "outer_rounds": 3,
+      "search_seconds": 79.4618402670003,
+      "total_time": 3315.2687978195686
+    },
+    {
+      "map": "S0M2",
+      "scene": "S1",
+      "solver": "CHANet",
+      "completed": true,
+      "evaluations": null,
+      "outer_rounds": null,
+      "wall_seconds": 1.5283273800000643,
+      "total_time": 3370.7943091308152
+    },
+    {
+      "map": "S0M2",
+      "scene": "S2",
+      "solver": "GA",
+      "completed": true,
+      "evaluations": 55,
+      "outer_rounds": 3,
+      "search_seconds": 82.33183903099962,
+      "total_time": 3566.7027553578664
+    },
+    {
+      "map": "S0M2",
+      "scene": "S2",
+      "solver": "CHANet",
+      "completed": true,
+      "evaluations": null,
+      "outer_rounds": null,
+      "wall_seconds": 1.4294014710003466,
+      "total_time": 3448.273568822253
+    },
+    {
+      "map": "S0M2",
+      "scene": "S3",
+      "solver": "GA",
+      "completed": true,
+      "evaluations": 55,
+      "outer_rounds": 3,
+      "search_seconds": 85.75876209699982,
+      "total_time": 3604.742018858988
+    },
+    {
+      "map": "S0M2",
+      "scene": "S3",
+      "solver": "CHANet",
+      "completed": true,
+      "evaluations": null,
+      "outer_rounds": null,
+      "wall_seconds": 1.4975647660003233,
+      "total_time": 3431.653171129121
+    }
+  ],
+  "finished": 1797417296.119906,
+  "wall_seconds": 491.4121183719999
+}

@@ -1,0 +1,6 @@
+/home/ps/Desktop/Graph_planning/graph-uav-cpp/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+sha 82d67f410750cc525e1a9d23a9a542bea3bdd51ce789669cd16067818d70bc14
+load 0.32980168400035836
+episode 1.651493893999941 True 2700.8847688986416 1336.8571339335167 1088.6122970971408 275.4153378679849 16 6
+replay {'completed': True, 'termination_reason': 'mission_complete', 'total_time': 2700.8847688986416, 'coverage_ratio': 1.0, 'done': True}

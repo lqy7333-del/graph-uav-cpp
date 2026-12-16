@@ -1,0 +1,9 @@
+/home/ps/Desktop/Graph_planning/graph-uav-cpp/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+S0M1 S1 GA True 2779.393906338262 CH True 2700.8847688986416 clos -3.637978807091713e-12 -3.637978807091713e-12 replay True True
+S0M1 S2 GA True 2984.8447236709144 CH True 3047.533116989416 clos 0.0 7.275957614183426e-12 replay True True
+S0M1 S3 GA True 2866.3785048587956 CH True 2900.973504427711 clos 0.0 1.0913936421275139e-11 replay True True
+S0M2 S1 GA True 3315.2687978195686 CH True 3370.7943091308152 clos 7.275957614183426e-12 -3.637978807091713e-12 replay True True
+S0M2 S2 GA True 3566.7027553578664 CH True 3448.273568822253 clos -7.275957614183426e-12 -3.637978807091713e-12 replay True True
+S0M2 S3 GA True 3604.742018858988 CH True 3431.653171129121 clos 0.0 0.0 replay True True
+DONE 12

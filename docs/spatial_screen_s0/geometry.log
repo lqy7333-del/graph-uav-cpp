@@ -1,0 +1,372 @@
+/home/ps/Desktop/Graph_planning/graph-uav-cpp/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+{
+  "seed_base": 2050000,
+  "max_candidates": 20,
+  "attempts": [
+    {
+      "seed": 2050000,
+      "candidate": true,
+      "area_ok": false,
+      "geometry_ok": null,
+      "layouts_ok": null,
+      "field_area_total_m2": 125997.40614838377,
+      "failure": "field area outside 90000-120000"
+    },
+    {
+      "seed": 2050001,
+      "candidate": true,
+      "area_ok": true,
+      "geometry_ok": true,
+      "layouts_ok": true,
+      "field_area_total_m2": 106973.02473198142,
+      "s2_layout": {
+        "factor": 1.35,
+        "nn_boundary_m": 60.94969733863731,
+        "overlaps": [],
+        "outside_workspace": []
+      },
+      "s3_layout": {
+        "cluster_min_boundary_m": 174.99999999999997,
+        "shift_m": 62.790232526543775,
+        "labels": {
+          "field-1": "A",
+          "field-2": "B",
+          "field-3": "B",
+          "field-4": "B",
+          "field-5": "B",
+          "field-6": "B",
+          "field-7": "A",
+          "field-8": "A",
+          "field-9": "A",
+          "field-10": "A"
+        },
+        "cluster_order": [
+          "field-10",
+          "field-8",
+          "field-9",
+          "field-7",
+          "field-1",
+          "field-6",
+          "field-5",
+          "field-2",
+          "field-3",
+          "field-4"
+        ],
+        "overlaps": [],
+        "outside_workspace": []
+      },
+      "reachability": {
+        "S1": {
+          "feasible_fields": 10,
+          "all_fields_feasible": true
+        },
+        "S2": {
+          "feasible_fields": 10,
+          "all_fields_feasible": true
+        },
+        "S3": {
+          "feasible_fields": 10,
+          "all_fields_feasible": true
+        }
+      },
+      "accepted": true
+    },
+    {
+      "seed": 2050002,
+      "candidate": true,
+      "area_ok": true,
+      "geometry_ok": true,
+      "layouts_ok": true,
+      "field_area_total_m2": 115929.63836682269,
+      "s2_layout": {
+        "factor": 1.35,
+        "nn_boundary_m": 55.9077867511942,
+        "overlaps": [],
+        "outside_workspace": []
+      },
+      "s3_layout": {
+        "cluster_min_boundary_m": 175.00000000000003,
+        "shift_m": 83.96989699023092,
+        "labels": {
+          "field-1": "A",
+          "field-2": "A",
+          "field-3": "B",
+          "field-4": "B",
+          "field-5": "A",
+          "field-6": "A",
+          "field-7": "B",
+          "field-8": "B",
+          "field-9": "B",
+          "field-10": "A"
+        },
+        "cluster_order": [
+          "field-5",
+          "field-1",
+          "field-6",
+          "field-10",
+          "field-2",
+          "field-9",
+          "field-3",
+          "field-8",
+          "field-4",
+          "field-7"
+        ],
+        "overlaps": [],
+        "outside_workspace": []
+      },
+      "reachability": {
+        "S1": {
+          "feasible_fields": 10,
+          "all_fields_feasible": true
+        },
+        "S2": {
+          "feasible_fields": 10,
+          "all_fields_feasible": true
+        },
+        "S3": {
+          "feasible_fields": 10,
+          "all_fields_feasible": true
+        }
+      },
+      "accepted": true
+    }
+  ],
+  "accepted_seeds": [
+    2050001,
+    2050002
+  ],
+  "sparse_factor": 1.35,
+  "cluster_target_m": 175.0,
+  "maps": {
+    "S0M1": {
+      "base_seed": 2050001,
+      "scenes": [
+        {
+          "scene_name": "S1",
+          "scene": "S1 dense",
+          "metrics": {
+            "mean_nn_boundary_m": 17.397741454391443,
+            "mean_nn_centroid_m": 124.64680530967436,
+            "mean_pairwise_centroid_m": 332.1582498040367,
+            "mean_depot_centroid_m": 425.11895681197046,
+            "min_depot_boundary_m": 67.18148886659942,
+            "field_area_total_m2": 106973.02473198142,
+            "task_discrete_coverage_m2": 107200.0,
+            "grid_point_count": 1072,
+            "field_count": 10,
+            "overlaps": [],
+            "outside_workspace": [],
+            "all_valid_shape": true,
+            "cluster_min_boundary_m": null,
+            "geometry_fingerprint": "6f847f4563c17b90d8010c8e417f50244a1039e637ceca486e77cde0105cc1b5",
+            "instance_fingerprint": "162c189b21980ee21b0ad374fd076967ebbcfe23abca6a6e1ab3289922611f4d",
+            "depot_position": [
+              -80.33052092744038,
+              -102.04960525361821
+            ]
+          },
+          "cluster_labels": {
+            "field-1": null,
+            "field-2": null,
+            "field-3": null,
+            "field-4": null,
+            "field-5": null,
+            "field-6": null,
+            "field-7": null,
+            "field-8": null,
+            "field-9": null,
+            "field-10": null
+          },
+          "bounds": [
+            -1176.2748035931727,
+            -1515.1280909427442,
+            1727.4804644704564,
+            1849.863300961908
+          ],
+          "snapshot": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/spatial_screen_s0/geometry/S0M1/S0M1_S1.pkl",
+          "snapshot_sha256": "6831e350ceb2f1491d3a0225aa33df60101dcc668fd8303a6ba7a59d1b75f274"
+        },
+        {
+          "scene_name": "S2",
+          "scene": "S2 sparse",
+          "metrics": {
+            "mean_nn_boundary_m": 60.94969733863731,
+            "mean_nn_centroid_m": 168.27318716806036,
+            "mean_pairwise_centroid_m": 448.4136372354495,
+            "mean_depot_centroid_m": 454.89661912775426,
+            "min_depot_boundary_m": 8.110913728488086,
+            "field_area_total_m2": 106973.02473198142,
+            "task_discrete_coverage_m2": 107200.0,
+            "grid_point_count": 1072,
+            "field_count": 10,
+            "overlaps": [],
+            "outside_workspace": [],
+            "all_valid_shape": true,
+            "cluster_min_boundary_m": null,
+            "geometry_fingerprint": "2176f3f8f22b3de9cad843b9dccd45fe623beeff83d5b9c3eab8c59a4c71ad0b",
+            "instance_fingerprint": "634f108395dd0f890777fbb1d91d156151b2b858a0e86c2a67e80386104ce6b6",
+            "depot_position": [
+              -80.33052092744038,
+              -102.04960525361821
+            ]
+          },
+          "cluster_labels": {
+            "field-1": null,
+            "field-2": null,
+            "field-3": null,
+            "field-4": null,
+            "field-5": null,
+            "field-6": null,
+            "field-7": null,
+            "field-8": null,
+            "field-9": null,
+            "field-10": null
+          },
+          "bounds": [
+            -1176.2748035931727,
+            -1515.1280909427442,
+            1727.4804644704564,
+            1849.863300961908
+          ],
+          "snapshot": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/spatial_screen_s0/geometry/S0M1/S0M1_S2.pkl",
+          "snapshot_sha256": "83db9292eaef4b48970ba5eb0637729531f0181478cd0e1dde75e35cfb2978a4"
+        },
+        {
+          "scene_name": "S3",
+          "scene": "S3 two-cluster",
+          "metrics": {
+            "mean_nn_boundary_m": 17.397741454391443,
+            "mean_nn_centroid_m": 125.48190826351542,
+            "mean_pairwise_centroid_m": 390.9662651961674,
+            "mean_depot_centroid_m": 451.8754814788314,
+            "min_depot_boundary_m": 57.31384306775129,
+            "field_area_total_m2": 106973.02473198142,
+            "task_discrete_coverage_m2": 107200.0,
+            "grid_point_count": 1072,
+            "field_count": 10,
+            "overlaps": [],
+            "outside_workspace": [],
+            "all_valid_shape": true,
+            "cluster_min_boundary_m": 174.99999999999997,
+            "geometry_fingerprint": "ccd62ab8ebc1d2b87d1c45060d363b010e55b24d590fee18b2d302f1b0b4984f",
+            "instance_fingerprint": "d363f6180f5642bf7a2309973021ff7058eaaa171e050ec6a70f6df867d9fe56",
+            "depot_position": [
+              -80.33052092744038,
+              -102.04960525361821
+            ]
+          },
+          "cluster_labels": {
+            "field-1": "A",
+            "field-2": "B",
+            "field-3": "B",
+            "field-4": "B",
+            "field-5": "B",
+            "field-6": "B",
+            "field-7": "A",
+            "field-8": "A",
+            "field-9": "A",
+            "field-10": "A"
+          },
+          "bounds": [
+            -1176.2748035931727,
+            -1515.1280909427442,
+            1727.4804644704564,
+            1849.863300961908
+          ],
+          "snapshot": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/spatial_screen_s0/geometry/S0M1/S0M1_S3.pkl",
+          "snapshot_sha256": "c6262d520192c64cbc84fd66e42ba737f07862a17425dca660639ad21dfb4e18"
+        }
+      ]
+    },
+    "S0M2": {
+      "base_seed": 2050002,
+      "scenes": [
+        {
+          "scene_name": "S1",
+          "scene": "S1 dense",
+          "metrics": {
+            "mean_nn_boundary_m": 16.479359100532143,
+            "mean_nn_centroid_m": 112.74103456396847,
+            "mean_pairwise_centroid_m": 334.293457523973,
+            "mean_depot_centroid_m": 609.412725894245,
+            "min_depot_boundary_m": 322.13029310028674,
+            "field_area_total_m2": 115929.63836682269,
+            "task_discrete_coverage_m2": 118200.0,
+            "grid_point_count": 1182,
+            "field_count": 10,
+            "overlaps": [],
+            "outside_workspace": [],
+            "all_valid_shape": true,
+            "cluster_min_boundary_m": null,
+            "geometry_fingerprint": "6cc99203f55baf3b74ce83bd7c11b7cef0c0742a5427e171a26ca764fe3e56d1",
+            "instance_fingerprint": "bee848f960365cff71abd72891f1f80f5c936c703a54d93402b781e0a3c69699",
+            "depot_position": [
+              -376.83830391871743,
+              177.03893364220858
+            ]
+          },
+          "cluster_labels": {
+            "field-1": null,
+            "field-2": null,
+            "field-3": null,
+            "field-4": null,
+            "field-5": null,
+            "field-6": null,
+            "field-7": null,
+            "field-8": null,
+            "field-9": null,
+            "field-10": null
+          },
+          "bounds": [
+            -1218.9467996605672,
+            -1505.4202209403738,
+            1684.8084684030619,
+            1859.5711709642783
+          ],
+          "snapshot": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/spatial_screen_s0/geometry/S0M2/S0M2_S1.pkl",
+          "snapshot_sha256": "dd9d8913dce023bcbefd33f4f9457a3f41c5759cc7897e4da8c790806d46d2ef"
+        },
+        {
+          "scene_name": "S2",
+          "scene": "S2 sparse",
+          "metrics": {
+            "mean_nn_boundary_m": 55.9077867511942,
+            "mean_nn_centroid_m": 152.20039666135742,
+            "mean_pairwise_centroid_m": 451.29616765736347,
+            "mean_depot_centroid_m": 625.8470024862281,
+            "min_depot_boundary_m": 245.3203029529294,
+            "field_area_total_m2": 115929.63836682269,
+            "task_discrete_coverage_m2": 118200.0,
+            "grid_point_count": 1182,
+            "field_count": 10,
+            "overlaps": [],
+            "outside_workspace": [],
+            "all_valid_shape": true,
+            "cluster_min_boundary_m": null,
+            "geometry_fingerprint": "982a2718af748d6c12f75b79e00f5adae3300888efd4498250e58956c41ec471",
+            "instance_fingerprint": "8283c0824e776709d81abb3ee8e824abbfd446908d805c40a5242f3381f91a28",
+            "depot_position": [
+              -376.83830391871743,
+              177.03893364220858
+            ]
+          },
+          "cluster_labels": {
+            "field-1": null,
+            "field-2": null,
+            "field-3": null,
+            "field-4": null,
+            "field-5": null,
+            "field-6": null,
+            "field-7": null,
+            "field-8": null,
+            "field-9": null,
+            "field-10": null
+          },
+          "bounds": [
+            -1218.9467996605672,
+            -1505.4202209403738,
+            1684.8084684030619,
+            1859.5711709642783
+          ],
+          "snapshot": "/home/ps/Desktop/Graph_planning/graph-uav-experiment
