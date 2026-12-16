@@ -1,0 +1,58 @@
+{
+  "scales": {
+    "10": {
+      "instances": 30,
+      "ga_terminations": {
+        "evaluation_limit": 23,
+        "wall_limit": 7
+      },
+      "ga_completed": 30,
+      "config_num_fields": {
+        "min": 10,
+        "max": 10
+      }
+    },
+    "15": {
+      "instances": 30,
+      "ga_terminations": {
+        "evaluation_limit": 28,
+        "wall_limit": 2
+      },
+      "ga_completed": 30,
+      "config_num_fields": {
+        "min": 15,
+        "max": 15
+      }
+    },
+    "20": {
+      "instances": 30,
+      "ga_terminations": {
+        "evaluation_limit": 24,
+        "wall_limit": 6
+      },
+      "ga_completed": 30,
+      "config_num_fields": {
+        "min": 20,
+        "max": 20
+      }
+    }
+  },
+  "models": {
+    "A10_u1060": {
+      "path": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/episode10/formal_random_instances_s42/ckpt_update_1060.pt",
+      "sha256": "82d67f410750cc525e1a9d23a9a542bea3bdd51ce789669cd16067818d70bc14",
+      "size": 19572379
+    },
+    "A10_u1200": {
+      "path": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/episode10/formal_random_instances_s42/ckpt_update_1200.pt",
+      "sha256": "10adbffca211cbb711793d3b2d19182a0ec66329cf40151ce8523185d0c63ab4",
+      "size": 19042139
+    }
+  },
+  "errors": [],
+  "instances": 90,
+  "unique_keys": 90,
+  "models_ok": true,
+  "main_actions_total": 2474,
+  "ga_final_actions_total": 2617
+}

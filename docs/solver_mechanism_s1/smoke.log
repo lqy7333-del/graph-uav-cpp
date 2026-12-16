@@ -1,0 +1,17 @@
+10 1500000 GA_final T 3059.28 done 1
+10 1500000 GA_initializer T 3118.57 done 2
+10 1500000 CHANet_u1060 T 3090.71 done 3
+10 1500000 CHANet_u1200 T 3075.55 done 4
+15 1700000 GA_final T 4515.76 done 5
+15 1700000 GA_initializer T 4547.06 done 6
+15 1700000 CHANet_u1060 T 4454.23 done 7
+15 1700000 CHANet_u1200 T 4348.87 done 8
+20 1800000 GA_final T 7460.89 done 9
+20 1800000 GA_initializer T 7485.97 done 10
+20 1800000 CHANet_u1060 T 7307.14 done 11
+20 1800000 CHANet_u1200 T 7352.76 done 12
+{
+  "rows": 12,
+  "errors": 0,
+  "wall": 35.26425791700058
+}

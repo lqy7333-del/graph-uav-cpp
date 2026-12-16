@@ -1,3 +1,21 @@
+## 2026-12-16
+
+### S1 formal trajectory mechanism analysis
+
+- Replayed 360 stored traces (90 formal 10/15/20-field instances × GA final/initializer,
+  CHANet u1060/u1200); zero missing actions, zero regenerated, max cost error 0.0 s.
+- Added two closed ledgers (field/internal-external and complete between-spray paths);
+  max distance closure 4.4e-11 m and time closure 2.7e-12 s.
+- Formal results: GA still uses same-boundary 70.3/89.0/86.4% vs CHANet
+  48.4/48.7/54.5% under free choice; CHANet exit-connector saving
+  23.9/44.3/91.1 s; complete between-field time is worse for CHANet
+  (−20.4/−53.2/−60.9 s); net T_extra −7.9/+37.2/+119.1 s.
+- All visits have both exit types feasible; no forced-choice visits.
+- GA initialization is 100% same-boundary; reduction after search remains partial;
+  per-action fallback source is not stored (only aggregate fallback counts).
+- Added six S1 tests (passed) and report/figures/CSV/JSON under
+  `docs/solver_mechanism_s1/`.
+
 ## 2026-11-11
 
 ### 139. **Framework formal-area acceptance blocked by D→P error**

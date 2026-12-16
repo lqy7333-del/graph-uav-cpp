@@ -1,0 +1,14 @@
+{
+  "instances": 3,
+  "solvers": [
+    "GA_final",
+    "GA_initializer",
+    "CHANet_u1060",
+    "CHANet_u1200"
+  ],
+  "rows": 12,
+  "errors": [],
+  "wall_seconds": 35.26425791700058,
+  "regenerated": 0,
+  "smoke": true
+}

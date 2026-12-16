@@ -1,0 +1,5 @@
+/home/ps/Desktop/Graph_planning/graph-uav-cpp/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+10 instance_1500020 field-4 {'instance_id': 'instance_1500020', 'exit_diff': 25.749539684990772, 'median': 24.518139395688742}
+15 instance_1700019 field-13 {'instance_id': 'instance_1700019', 'exit_diff': 43.855007224463144, 'median': 43.61933351310584}
+20 instance_1800020 field-10 {'instance_id': 'instance_1800020', 'exit_diff': 88.8233811803621, 'median': 88.42103554853489}
