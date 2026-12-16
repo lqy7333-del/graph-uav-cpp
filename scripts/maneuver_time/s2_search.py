@@ -50,8 +50,7 @@ def main():
   c=run_chanet(policy,(snap[('G0',1)],out,'G0',1,pairs[0]['G0_seed'])); runs.append(c)
   if not c['completed']: raise RuntimeError('first G0 CHANet correctness check failed')
   # Remaining five GA searches in parallel; one thread each.
-  rest=[('G0' if (mp,i)!=( 'G0',1) else 'G0',i,seed) for mp,i,seed in items]
-  rest=[x for x in rest if not (x[0]=='G0' and x[1]==1)]
+  rest=items[1:]
   global CFG
   with ProcessPoolExecutor(max_workers=a.workers) as ex:
    futs=[ex.submit(run_ga,(snap[(mp,i)],str(out),mp,i,seed,None)) for mp,i,seed in rest]
