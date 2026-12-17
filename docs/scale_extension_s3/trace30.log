@@ -1,0 +1,22 @@
+done 20 2500003 GA_initializer wall 200.9
+done 40 2500007 A10_u1200 wall 381.0
+done 60 2500010 A30_u1200 wall 582.2
+done 80 2500014 GA_initializer wall 765.9
+done 100 2500017 A10_u1200 wall 943.7
+done 120 2500020 A30_u1200 wall 1142.5
+done 140 2500024 GA_initializer wall 1322.5
+done 160 2500027 A10_u1200 wall 1504.0
+done 180 2500030 A30_u1200 wall 1692.3
+{
+  "traces": 180,
+  "expected": 180,
+  "completed": 180,
+  "errors": 0,
+  "max_total_time_error": 0.0,
+  "max_A_closure": 1.0186340659856796e-10,
+  "max_B_closure": 1.1641532182693481e-10,
+  "max_A_B": 3.637978807091713e-12,
+  "max_split_error": 7.275957614183426e-12,
+  "wall_seconds": 1693.780171966995,
+  "regenerated": 0
+}

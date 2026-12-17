@@ -1,0 +1,33 @@
+/home/ps/Desktop/Graph_planning/graph-uav-cpp/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+2500000 cost 10972.522 eval 220 term wall_limit outer 3 wall 1800.1 done=1/30
+2500001 cost 12071.044 eval 98 term wall_limit outer 1 wall 1800.2 done=2/30
+2500002 cost 9978.019 eval 251 term wall_limit outer 3 wall 1800.1 done=3/30
+2500003 cost 11315.283 eval 198 term wall_limit outer 3 wall 1800.0 done=4/30
+2500004 cost 10102.312 eval 208 term wall_limit outer 3 wall 1800.3 done=5/30
+2500006 cost 10333.868 eval 199 term wall_limit outer 3 wall 1800.1 done=6/30
+2500007 cost 10784.121 eval 194 term wall_limit outer 3 wall 1800.1 done=7/30
+2500008 cost 11803.443 eval 223 term wall_limit outer 3 wall 1800.1 done=8/30
+2500009 cost 10392.956 eval 237 term wall_limit outer 3 wall 1800.1 done=9/30
+2500010 cost 13292.092 eval 121 term wall_limit outer 1 wall 1800.7 done=10/30
+2500011 cost 9257.304 eval 249 term wall_limit outer 3 wall 1800.0 done=11/30
+2500012 cost 12563.838 eval 149 term wall_limit outer 2 wall 1800.2 done=12/30
+2500013 cost 11683.638 eval 216 term wall_limit outer 3 wall 1800.1 done=13/30
+2500014 cost 11825.95 eval 204 term wall_limit outer 3 wall 1800.1 done=14/30
+2500015 cost 9991.208 eval 216 term wall_limit outer 3 wall 1800.2 done=15/30
+2500016 cost 11645.573 eval 207 term wall_limit outer 3 wall 1800.1 done=16/30
+2500017 cost 9963.575 eval 197 term wall_limit outer 3 wall 1800.1 done=17/30
+2500018 cost 11048.787 eval 170 term wall_limit outer 2 wall 1800.1 done=18/30
+2500019 cost 9784.395 eval 183 term wall_limit outer 2 wall 1800.1 done=19/30
+2500020 cost 11066.546 eval 171 term wall_limit outer 2 wall 1800.0 done=20/30
+2500021 cost 11169.454 eval 208 term wall_limit outer 3 wall 1800.1 done=21/30
+2500022 cost 11263.088 eval 190 term wall_limit outer 2 wall 1800.1 done=22/30
+2500023 cost 10200.181 eval 217 term wall_limit outer 3 wall 1800.0 done=23/30
+2500024 cost 10785.023 eval 196 term wall_limit outer 3 wall 1800.1 done=24/30
+2500025 cost 9291.337 eval 190 term wall_limit outer 2 wall 1800.0 done=25/30
+2500026 cost 11458.971 eval 196 term wall_limit outer 3 wall 1800.1 done=26/30
+2500027 cost 10669.579 eval 199 term wall_limit outer 3 wall 1800.0 done=27/30
+2500028 cost 10513.245 eval 206 term wall_limit outer 3 wall 1800.1 done=28/30
+2500029 cost 10380.658 eval 216 term wall_limit outer 3 wall 1800.1 done=29/30
+2500030 cost 10685.434 eval 174 term wall_limit outer 2 wall 1800.1 done=30/30
+QUEUE_COMPLETE 30 wall 54563.51691651344

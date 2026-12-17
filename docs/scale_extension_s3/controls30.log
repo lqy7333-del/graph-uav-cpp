@@ -1,0 +1,199 @@
+/home/ps/Desktop/Graph_planning/graph-uav-cpp/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+A10_u1060 2500000 10735.31 True True 10.442
+A10_u1060 2500001 11782.88 True True 14.209
+A10_u1060 2500002 9798.85 True True 9.262
+A10_u1060 2500003 11071.52 True True 11.036
+A10_u1060 2500004 9812.97 True True 10.651
+A10_u1060 2500006 10056.57 True True 11.538
+A10_u1060 2500007 10382.02 True True 12.483
+A10_u1060 2500008 11746.16 True True 10.752
+A10_u1060 2500009 10262.27 True True 11.473
+A10_u1060 2500010 13293.0 True True 16.097
+A10_u1060 2500011 9434.24 True True 9.344
+A10_u1060 2500012 11985.13 True True 15.582
+A10_u1060 2500013 11668.88 True True 11.506
+A10_u1060 2500014 11697.77 True True 12.142
+A10_u1060 2500015 9564.7 True True 10.84
+A10_u1060 2500016 10983.91 True True 11.356
+A10_u1060 2500017 9603.07 True True 11.076
+A10_u1060 2500018 10805.28 True True 13.136
+A10_u1060 2500019 9585.65 True True 11.978
+A10_u1060 2500020 11084.67 True True 12.867
+A10_u1060 2500021 11050.75 True True 11.408
+A10_u1060 2500022 11438.65 True True 12.181
+A10_u1060 2500023 10017.64 True True 11.235
+A10_u1060 2500024 10472.24 True True 11.54
+A10_u1060 2500025 9039.81 True True 10.699
+A10_u1060 2500026 11174.73 True True 11.767
+A10_u1060 2500027 10479.05 True True 10.913
+A10_u1060 2500028 10426.58 True True 10.57
+A10_u1060 2500029 10158.58 True True 10.999
+A10_u1060 2500030 10592.83 True True 13.14
+A10_u1200 2500000 10483.1 True True 10.287
+A10_u1200 2500001 11549.35 True True 15.579
+A10_u1200 2500002 9724.15 True True 10.091
+A10_u1200 2500003 10969.2 True True 11.39
+A10_u1200 2500004 9749.62 True True 10.713
+A10_u1200 2500006 10091.51 True True 11.832
+A10_u1200 2500007 10293.48 True True 13.135
+A10_u1200 2500008 11686.11 True True 10.616
+A10_u1200 2500009 10276.15 True True 10.396
+A10_u1200 2500010 13132.26 True True 17.997
+A10_u1200 2500011 9054.88 True True 8.794
+A10_u1200 2500012 12018.31 True True 14.476
+A10_u1200 2500013 11736.06 True True 10.93
+A10_u1200 2500014 11546.54 True True 12.036
+A10_u1200 2500015 9720.92 True True 11.722
+A10_u1200 2500016 11029.88 True True 10.727
+A10_u1200 2500017 9598.95 True True 10.746
+A10_u1200 2500018 10574.86 True True 13.908
+A10_u1200 2500019 9330.31 True True 11.619
+A10_u1200 2500020 10990.17 True True 13.298
+A10_u1200 2500021 10994.64 True True 10.52
+A10_u1200 2500022 11134.99 True True 12.731
+A10_u1200 2500023 9981.38 True True 11.813
+A10_u1200 2500024 10430.5 True True 12.133
+A10_u1200 2500025 9194.97 True True 11.805
+A10_u1200 2500026 11367.26 True True 12.358
+A10_u1200 2500027 10324.94 True True 11.275
+A10_u1200 2500028 10393.03 True True 11.539
+A10_u1200 2500029 10003.77 True True 11.215
+A10_u1200 2500030 10482.21 True True 13.145
+A30_u1060 2500000 10601.38 True True 10.605
+A30_u1060 2500001 11608.03 True True 15.966
+A30_u1060 2500002 9631.39 True True 9.793
+A30_u1060 2500003 10913.29 True True 11.761
+A30_u1060 2500004 9818.05 True True 11.043
+A30_u1060 2500006 9823.06 True True 11.608
+A30_u1060 2500007 10115.42 True True 12.583
+A30_u1060 2500008 12050.47 True True 10.911
+A30_u1060 2500009 10260.67 True True 10.942
+A30_u1060 2500010 12927.38 True True 16.941
+A30_u1060 2500011 9421.87 True True 9.725
+A30_u1060 2500012 11563.31 True True 13.1
+A30_u1060 2500013 11496.42 True True 10.699
+A30_u1060 2500014 11702.76 True True 11.24
+A30_u1060 2500015 9762.68 True True 11.864
+A30_u1060 2500016 10951.98 True True 11.251
+A30_u1060 2500017 9371.55 True True 10.623
+A30_u1060 2500018 10818.1 True True 15.11
+A30_u1060 2500019 9401.45 True True 11.71
+A30_u1060 2500020 10834.1 True True 12.018
+A30_u1060 2500021 10903.31 True True 11.481
+A30_u1060 2500022 10968.06 True True 11.307
+A30_u1060 2500023 9601.58 True True 10.725
+A30_u1060 2500024 10263.0 True True 11.212
+A30_u1060 2500025 8897.05 True True 11.023
+A30_u1060 2500026 11163.46 True True 11.606
+A30_u1060 2500027 10210.76 True True 11.627
+A30_u1060 2500028 10482.43 True True 11.038
+A30_u1060 2500029 10059.2 True True 11.419
+A30_u1060 2500030 10234.59 True True 12.755
+A30_u1200 2500000 10399.72 True True 10.999
+A30_u1200 2500001 11687.0 True True 18.207
+A30_u1200 2500002 9745.35 True True 10.352
+A30_u1200 2500003 11114.59 True True 12.986
+A30_u1200 2500004 9825.15 True True 11.401
+A30_u1200 2500006 10064.21 True True 11.682
+A30_u1200 2500007 10150.42 True True 12.383
+A30_u1200 2500008 11868.12 True True 11.196
+A30_u1200 2500009 9955.81 True True 10.89
+A30_u1200 2500010 12810.34 True True 17.531
+A30_u1200 2500011 9372.21 True True 9.725
+A30_u1200 2500012 11692.17 True True 14.692
+A30_u1200 2500013 11557.5 True True 11.352
+A30_u1200 2500014 11521.05 True True 11.167
+A30_u1200 2500015 9559.3 True True 12.179
+A30_u1200 2500016 10750.44 True True 11.047
+A30_u1200 2500017 9412.08 True True 11.646
+A30_u1200 2500018 10873.57 True True 14.496
+A30_u1200 2500019 9437.91 True True 11.265
+A30_u1200 2500020 10787.2 True True 12.008
+A30_u1200 2500021 10981.58 True True 11.107
+A30_u1200 2500022 11070.16 True True 11.692
+A30_u1200 2500023 9779.05 True True 10.697
+A30_u1200 2500024 10503.12 True True 11.76
+A30_u1200 2500025 9062.53 True True 10.614
+A30_u1200 2500026 11178.24 True True 13.212
+A30_u1200 2500027 10118.12 True True 11.168
+A30_u1200 2500028 10448.34 True True 11.136
+A30_u1200 2500029 10162.82 True True 11.939
+A30_u1200 2500030 10683.27 True True 13.997
+{
+  "ga_initializer": {
+    "completed": 30,
+    "mean_total_time": 10948.882910150693,
+    "mean_components": {
+      "time_work_base": 4309.174615970288,
+      "time_nonwork_base": 5698.610570435485,
+      "time_maneuver_extra": 941.0977237449201,
+      "time_service": 0.0
+    },
+    "mean_distance": 80062.2814912462,
+    "mean_visits": 60.96666666666667,
+    "mean_resupplies": 20.3,
+    "replay_all": true,
+    "mean_eval_wall_seconds": 9.52014286553349
+  },
+  "A10_u1060": {
+    "completed": 30,
+    "mean_total_time": 10673.52283325302,
+    "mean_components": {
+      "time_work_base": 4278.424300439944,
+      "time_nonwork_base": 5471.036481376702,
+      "time_maneuver_extra": 924.0620514363741,
+      "time_service": 0.0
+    },
+    "mean_distance": 77995.68625453318,
+    "mean_visits": 55.233333333333334,
+    "mean_resupplies": 20.3,
+    "replay_all": true,
+    "mean_eval_wall_seconds": 11.740789714733182
+  },
+  "A10_u1200": {
+    "completed": 30,
+    "mean_total_time": 10595.45066570695,
+    "mean_components": {
+      "time_work_base": 4283.021910496549,
+      "time_nonwork_base": 5403.204973982177,
+      "time_maneuver_extra": 909.2237812282261,
+      "time_service": 0.0
+    },
+    "mean_distance": 77489.8150758298,
+    "mean_visits": 56.03333333333333,
+    "mean_resupplies": 20.3,
+    "replay_all": true,
+    "mean_eval_wall_seconds": 11.96087093290007
+  },
+  "A30_u1060": {
+    "completed": 30,
+    "mean_total_time": 10528.560059457692,
+    "mean_components": {
+      "time_work_base": 4280.4727478873865,
+      "time_nonwork_base": 5335.357208211379,
+      "time_maneuver_extra": 912.7301033589272,
+      "time_service": 0.0
+    },
+    "mean_distance": 76926.63964879014,
+    "mean_visits": 55.63333333333333,
+    "mean_resupplies": 20.3,
+    "replay_all": true,
+    "mean_eval_wall_seconds": 11.789493144766675
+  },
+  "A30_u1200": {
+    "completed": 30,
+    "mean_total_time": 10552.378986100415,
+    "mean_components": {
+      "time_work_base": 4282.731276558869,
+      "time_nonwork_base": 5366.258604527134,
+      "time_maneuver_extra": 903.3891050144133,
+      "time_service": 0.0
+    },
+    "mean_distance": 77191.91904868801,
+    "mean_visits": 56.46666666666667,
+    "mean_resupplies": 20.3,
+    "replay_all": true,
+    "mean_eval_wall_seconds": 12.150917483600521
+  }
+}

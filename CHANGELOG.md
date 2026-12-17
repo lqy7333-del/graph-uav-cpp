@@ -1,5 +1,19 @@
 ## 2026-12-17
 
+### S3 formal scale-extension results (30 fields)
+
+- 30/30 GA searches completed, all wall-limited after mean196.77 evaluations
+  (98–251), mean2.63 outer rounds; 150 controls and 180 trajectory replays complete.
+- 30-field primary: GA T_extra6568.23 s vs A10 u1060 6395.10 s; saving173.14 s
+  (2.636%), 95% CI[109.35,237.64], p=0.0001, Holm0.0002, 26/30 CHANet wins.
+- Absolute advantage grows 10→30 but relative improvement is2.982% at20 and2.636% at30.
+  A30 u1060 beats A10 u1060 by147.01 s (p=0.0004, 23/30); A30 u1200 by42.78 s
+  (p=0.2305). 40-field candidates0/100; no40 formal results.
+- GA budget:30-field wall rate100%, mean evaluations down47.8% and outer rounds
+  down54.1% versus20. At common evaluation98, GA total-time disadvantage remains
+  +226.79 s at30. Primary, auxiliary, cost/return, budget and A30 tables, figures,
+  full trace results, GA histories/actions, README and tests added.
+
 ### S3 scale-extension formal freeze (30 fields; 40 blocked by geometry)
 
 - Seed audit rejected 2,300,000 (S2 overlap), chose 30-field block 2,500,000 and

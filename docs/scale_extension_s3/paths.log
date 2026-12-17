@@ -1,0 +1,15 @@
+{
+  "fields": 30,
+  "selected_seed": 2500001,
+  "return_time_difference": 29.524077474397473,
+  "median_return_time_difference": 30.64677567496301,
+  "same_field_different_exit_pair_found": true,
+  "field_id": "field-12",
+  "GA_exit_boundary": "B2",
+  "CHANet_exit_boundary": "B0",
+  "GA_coverage_m2": 11200.0,
+  "CHANet_coverage_m2": 11200.0,
+  "GA_step": 24,
+  "CHANet_step": 7,
+  "selection": "seed closest to median GA-CHANet return-time difference; within that instance, same-field pair with different exit IDs and closest visit coverage"
+}

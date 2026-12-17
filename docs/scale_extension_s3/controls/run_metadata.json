@@ -1,0 +1,11 @@
+{
+  "panel": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/nested_ga/independent30/panel",
+  "panel_manifest_sha256": "2c475ece5deeb1f0e83a135838d4645a9409d2f9eb94e42d12866f8d72a3cd6c",
+  "code_sha": "e699826c5703da00527efd157da5b125f94270b7",
+  "models": [
+    "A10_u1060",
+    "A10_u1200",
+    "A30_u1060",
+    "A30_u1200"
+  ]
+}

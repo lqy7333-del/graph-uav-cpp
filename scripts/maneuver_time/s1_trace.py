@@ -31,7 +31,7 @@ def split_prefix(path, point):
         acc+=seg
     return list(path),[],float(total)
 
-def collect(env, actions, solver, kind, expected, meta):
+def collect(env, actions, solver, kind, expected, meta, *, capture_records=False):
     env.reset(); visits=[]; at_depot=True; sortie_id=0; prev_field=None; prev_sortie=None; seen=set()
     for step,item in enumerate(actions):
         field_before_uav=env.uavs[0]
@@ -119,12 +119,16 @@ def collect(env, actions, solver, kind, expected, meta):
     # Ledger B: complete paths between consecutive spray tasks within each sortie.
     sorties={}
     for i,v in enumerate(visits): sorties.setdefault(v['sortie_id'],[]).append(i)
-    base=between=samecomp=scandB=to_depot=0.0
+    base=between=samecomp=scandB=to_depot=last_exit=last_return=0.0
+    last_visits=[]
     for sid,idxs in sorties.items():
         first=idxs[0]; last=idxs[-1]
         if visits[first]['pre_transfer_type']!='departure': raise ValueError(f'sortie {sid} first not departure')
         if visits[last]['return_distance']<=0: raise ValueError(f'sortie {sid} last no return')
         base+=visits[first]['pre_transfer_distance']+visits[first]['entry_connector_distance']
+        last_exit+=visits[last]['exit_connector_distance']
+        last_return+=visits[last]['return_distance']
+        last_visits.append(last)
         to_depot+=visits[last]['exit_connector_distance']+visits[last]['return_distance']
         for a,b in zip(idxs[:-1],idxs[1:]):
             if visits[b]['pre_transfer_type']=='same_field':
@@ -142,9 +146,14 @@ def collect(env, actions, solver, kind, expected, meta):
       'terminal_returns':sum(v['terminal_return'] for v in visits),'zero_spray_visits':zero_visits,
       'distance_A':{'departure':dep,'inter_field':inter,'same_field':same,'entry_connector':entry,'scan_transit':scan,'exit_connector':exitc,'return':ret,'spray':spray,'sum':A_dist,'total':total_dist,'closure_error':A_dist-total_dist},
       'time_A':{'extra':T_extra,'sum_extra':A_time,'total_time':total_time,'maneuver':man,'service':svc,'closure_total':A_time-total_time,'closure_extra':A_time-T_extra},
-      'distance_B':{'depot_to_spray':base,'between_fields_complete':between,'same_field_complete':samecomp,'scan_transit':scandB,'spray_to_depot':to_depot,'spray':spray,'sum':B_dist,'total':total_dist,'closure_error':B_dist-total_dist},
-      'time_B':{'extra':T_extra,'sum_extra':B_time,'total_time':total_time,'maneuver':man,'service':svc,'closure_total':B_time-total_time,'closure_extra':B_time-T_extra},
-      'A_B_extra_difference':A_time-B_time,'summary':{k:summary[k] for k in ('total_time','total_distance','time_work_base','time_nonwork_base','time_maneuver_extra','time_service','resupply_count','execution_count','returned_to_depot','coverage_ratio','time_closure_error')}}
+      'distance_B':{'depot_to_spray':base,'between_fields_complete':between,'same_field_complete':samecomp,'scan_transit':scandB,'last_spray_to_exit':last_exit,'exit_to_depot':last_return,'spray_to_depot':to_depot,'spray':spray,'sum':B_dist,'total':total_dist,'closure_error':B_dist-total_dist},
+      'time_B':{'extra':T_extra,'sum_extra':B_time,'total_time':total_time,'maneuver':man,'service':svc,'closure_total':B_time-total_time,'closure_extra':B_time-T_extra,
+                'last_spray_to_exit_time':last_exit/SPEED,'exit_to_depot_time':last_return/SPEED},
+      'A_B_extra_difference':A_time-B_time,'summary':{k:summary[k] for k in ('total_time','total_distance','time_work_base','time_nonwork_base','time_maneuver_extra','time_service','total_energy','total_payload','time_resupply_or_return','resupply_count','execution_count','returned_to_depot','coverage_ratio','time_closure_error')}}
+    if capture_records:
+      result['execution_records']=list(env.execution_records)
+      result['uav_trajectory']=summary.get('uav_trajectory',{})
+      result['final_summary']={k:v for k,v in summary.items() if k not in ('uav_trajectory','completed_fields')}
     # boundary metrics
     free=[v for v in visits if v['free_choice']]
     result.update({'same_all':sum(v['same_boundary'] for v in visits),'diff_all':sum(not v['same_boundary'] for v in visits),
@@ -158,6 +167,11 @@ def collect(env, actions, solver, kind, expected, meta):
       'fields_per_sortie':len(visits)/len(sorties) if sorties else None,
       'entry_connector_time':entry/SPEED,'scan_transit_time':scan/SPEED,'exit_connector_time':exitc/SPEED,'pre_transfer_time':(dep+inter+same)/SPEED,
       'return_time':ret/SPEED,'complete_between_time':between/SPEED,'same_complete_time':samecomp/SPEED,'depot_to_spray_time':base/SPEED,'spray_to_depot_time':to_depot/SPEED,
+      'return_same_boundary_ratio':sum(visits[i]['same_boundary'] for i in last_visits)/len(last_visits) if last_visits else None,
+      'return_same_coordinate_ratio':sum(visits[i]['same_coordinate'] for i in last_visits)/len(last_visits) if last_visits else None,
+      'last_spray_to_exit_distance':last_exit,'exit_to_depot_distance':last_return,'last_spray_to_exit_time':last_exit/SPEED,'exit_to_depot_time':last_return/SPEED,
+      'inter_field_visits':sum(v['pre_transfer_type']=='inter_field' for v in visits),'same_field_visits':sum(v['pre_transfer_type']=='same_field' for v in visits),'departure_visits':sum(v['pre_transfer_type']=='departure' for v in visits),
+      'avg_return_distance':ret/len(sorties) if sorties else None,'return_distance_total':ret,'return_count':len(sorties),
       'A_B_time_difference':A_time-B_time,'visits_list':visits})
     return result
 

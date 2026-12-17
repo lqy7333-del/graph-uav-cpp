@@ -1,0 +1,21 @@
+{
+  "available_scales": [
+    10,
+    15,
+    20,
+    30
+  ],
+  "n_instances": 120,
+  "absolute_slope_seconds_per_field": 9.260938014649293,
+  "absolute_ci95": [
+    5.653224795013242,
+    12.844967999527688
+  ],
+  "relative_slope_percent_per_field": 0.14105051491948248,
+  "relative_ci95": [
+    0.05146931501994344,
+    0.22649639019260479
+  ],
+  "bootstrap": "stratified within scale, 10,000, seed 20261216",
+  "note": "10/15/20/30 are different maps; instance-level descriptive trend; 40 absent"
+}

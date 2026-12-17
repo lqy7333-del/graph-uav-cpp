@@ -1,0 +1,7056 @@
+{
+  "config": {
+    "outer_population": 4,
+    "outer_generations": 6,
+    "inner_population": 8,
+    "inner_generations": 2,
+    "max_evaluations": 385,
+    "wall_seconds": 1800.0,
+    "max_steps": 500,
+    "seed": 42
+  },
+  "baseline": {
+    "completed": true,
+    "reason": "mission_complete",
+    "cost": 10315.112153084061,
+    "actions": [
+      [
+        "field-25",
+        "B2",
+        "B2"
+      ],
+      [
+        "field-24",
+        "B2",
+        "B2"
+      ],
+      [
+        "field-24",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-24",
+        "B2",
+        "B2"
+      ],
+      [
+        "field-23",
+        "B2",
+        "B2"
+      ],
+      [
+        "field-22",
+        "B2",
+        "B2"
+      ],
+      [
+        "field-26",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-27",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-27",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-22",
+        "B2",
+        "B2"
+      ],
+      [
+        "field-21",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-7",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-8",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-27",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-28",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-3",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-9",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-13",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-8",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-6",
+        "B2",
+        "B2"
+      ],
+      [
+        "field-5",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-21",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-15",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-15",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-5",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-4",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-4",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-4",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-3",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-29",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-29",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-2",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-30",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-13",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-17",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-17",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-14",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-15",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-18",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-12",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-11",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-30",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-1",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-1",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-2",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-1",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-10",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-17",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-16",
+        "B2",
+        "B2"
+      ],
+      [
+        "field-16",
+        "B2",
+        "B2"
+      ],
+      [
+        "field-11",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-10",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-10",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-16",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-18",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-19",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-20",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-20",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-20",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-10",
+        "B1",
+        "B1"
+      ]
+    ],
+    "gate_keys": [
+      0.65625,
+      0.65625,
+      0.34375,
+      0.65625,
+      0.65625,
+      0.65625,
+      0.03125,
+      0.03125,
+      0.03125,
+      0.65625,
+      0.34375,
+      0.34375,
+      0.34375,
+      0.03125,
+      0.03125,
+      0.34375,
+      0.03125,
+      0.34375,
+      0.34375,
+      0.65625,
+      0.34375,
+      0.34375,
+      0.34375,
+      0.34375,
+      0.34375,
+      0.34375,
+      0.34375,
+      0.34375,
+      0.34375,
+      0.03125,
+      0.03125,
+      0.34375,
+      0.03125,
+      0.03125,
+      0.34375,
+      0.34375,
+      0.03125,
+      0.03125,
+      0.03125,
+      0.34375,
+      0.34375,
+      0.03125,
+      0.03125,
+      0.03125,
+      0.34375,
+      0.03125,
+      0.03125,
+      0.34375,
+      0.65625,
+      0.65625,
+      0.34375,
+      0.03125,
+      0.03125,
+      0.34375,
+      0.03125,
+      0.03125,
+      0.03125,
+      0.03125,
+      0.03125,
+      0.34375
+    ],
+    "chromosome_order": [],
+    "chromosome_gates": [],
+    "summary": {
+      "total_time": 10315.112153084061,
+      "total_distance": 76168.10469777431,
+      "time_work_base": 4399.742792771809,
+      "time_nonwork_base": 5121.27029444998,
+      "time_maneuver_extra": 794.099065862276,
+      "time_service": 0.0,
+      "coverage_ratio": 1.0,
+      "resupply_count": 21,
+      "execution_count": 60,
+      "returned_to_depot": true,
+      "time_closure_error": 3.637978807091713e-12
+    },
+    "skipped_slots": 0,
+    "fallback_steps": 60,
+    "fallback_sources": {
+      "initialization": 60,
+      "sequence_exhausted": 0,
+      "skipped_slots": 0
+    },
+    "label": "action_space_nearest_initialization",
+    "generation": null,
+    "candidate": null
+  },
+  "best": {
+    "completed": true,
+    "reason": "mission_complete",
+    "cost": 10200.18111055137,
+    "actions": [
+      [
+        "field-25",
+        "B2",
+        "B2"
+      ],
+      [
+        "field-24",
+        "B3",
+        "B0"
+      ],
+      [
+        "field-24",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-24",
+        "B0",
+        "B1"
+      ],
+      [
+        "field-23",
+        "B3",
+        "B0"
+      ],
+      [
+        "field-22",
+        "B2",
+        "B2"
+      ],
+      [
+        "field-26",
+        "B1",
+        "B2"
+      ],
+      [
+        "field-27",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-27",
+        "B1",
+        "B3"
+      ],
+      [
+        "field-22",
+        "B2",
+        "B0"
+      ],
+      [
+        "field-21",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-7",
+        "B1",
+        "B2"
+      ],
+      [
+        "field-8",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-27",
+        "B2",
+        "B0"
+      ],
+      [
+        "field-28",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-3",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-9",
+        "B2",
+        "B2"
+      ],
+      [
+        "field-13",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-8",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-6",
+        "B2",
+        "B2"
+      ],
+      [
+        "field-5",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-21",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-15",
+        "B2",
+        "B0"
+      ],
+      [
+        "field-15",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-5",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-4",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-4",
+        "B2",
+        "B1"
+      ],
+      [
+        "field-4",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-3",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-29",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-29",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-2",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-30",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-13",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-17",
+        "B2",
+        "B2"
+      ],
+      [
+        "field-17",
+        "B2",
+        "B2"
+      ],
+      [
+        "field-14",
+        "B0",
+        "B2"
+      ],
+      [
+        "field-15",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-18",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-12",
+        "B0",
+        "B3"
+      ],
+      [
+        "field-11",
+        "B0",
+        "B2"
+      ],
+      [
+        "field-30",
+        "B3",
+        "B0"
+      ],
+      [
+        "field-1",
+        "B3",
+        "B1"
+      ],
+      [
+        "field-1",
+        "B3",
+        "B1"
+      ],
+      [
+        "field-2",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-1",
+        "B3",
+        "B3"
+      ],
+      [
+        "field-10",
+        "B1",
+        "B3"
+      ],
+      [
+        "field-17",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-16",
+        "B1",
+        "B0"
+      ],
+      [
+        "field-16",
+        "B2",
+        "B2"
+      ],
+      [
+        "field-11",
+        "B0",
+        "B1"
+      ],
+      [
+        "field-10",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-10",
+        "B1",
+        "B3"
+      ],
+      [
+        "field-16",
+        "B1",
+        "B1"
+      ],
+      [
+        "field-18",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-19",
+        "B0",
+        "B1"
+      ],
+      [
+        "field-20",
+        "B0",
+        "B1"
+      ],
+      [
+        "field-20",
+        "B2",
+        "B1"
+      ],
+      [
+        "field-20",
+        "B0",
+        "B0"
+      ],
+      [
+        "field-10",
+        "B1",
+        "B1"
+      ]
+    ],
+    "gate_keys": [
+      0.65625,
+      0.78125,
+      0.34375,
+      0.09375,
+      0.78125,
+      0.65625,
+      0.40625,
+      0.03125,
+      0.46875,
+      0.53125,
+      0.34375,
+      0.40625,
+      0.34375,
+      0.53125,
+      0.03125,
+      0.34375,
+      0.65625,
+      0.34375,
+      0.34375,
+      0.65625,
+      0.34375,
+      0.34375,
+      0.53125,
+      0.03125,
+      0.34375,
+      0.34375,
+      0.59375,
+      0.34375,
+      0.34375,
+      0.03125,
+      0.03125,
+      0.34375,
+      0.03125,
+      0.03125,
+      0.65625,
+      0.65625,
+      0.15625,
+      0.03125,
+      0.03125,
+      0.21875,
+      0.15625,
+      0.78125,
+      0.84375,
+      0.84375,
+      0.34375,
+      0.96875,
+      0.46875,
+      0.34375,
+      0.28125,
+      0.65625,
+      0.09375,
+      0.03125,
+      0.46875,
+      0.34375,
+      0.03125,
+      0.09375,
+      0.09375,
+      0.59375,
+      0.03125,
+      0.34375
+    ],
+    "chromosome_order": [
+      "field-25",
+      "field-24",
+      "field-24",
+      "field-24",
+      "field-23",
+      "field-22",
+      "field-26",
+      "field-27",
+      "field-27",
+      "field-22",
+      "field-21",
+      "field-7",
+      "field-8",
+      "field-27",
+      "field-28",
+      "field-3",
+      "field-9",
+      "field-13",
+      "field-8",
+      "field-6",
+      "field-5",
+      "field-21",
+      "field-15",
+      "field-15",
+      "field-5",
+      "field-4",
+      "field-4",
+      "field-4",
+      "field-3",
+      "field-29",
+      "field-29",
+      "field-2",
+      "field-30",
+      "field-13",
+      "field-17",
+      "field-17",
+      "field-14",
+      "field-15",
+      "field-18",
+      "field-12",
+      "field-11",
+      "field-30",
+      "field-1",
+      "field-1",
+      "field-2",
+      "field-1",
+      "field-10",
+      "field-17",
+      "field-16",
+      "field-16",
+      "field-11",
+      "field-10",
+      "field-10",
+      "field-16",
+      "field-18",
+      "field-19",
+      "field-20",
+      "field-20",
+      "field-20",
+      "field-10"
+    ],
+    "chromosome_gates": [
+      -1.0,
+      0.78689189766257,
+      0.34375,
+      0.08650522143779271,
+      0.7652742410204625,
+      0.65625,
+      0.39511325822861765,
+      0.03125,
+      0.46739014923231015,
+      0.5334677638103494,
+      0.34375,
+      0.3909925654289903,
+      0.34375,
+      0.5457244686408226,
+      -1.0,
+      -1.0,
+      0.6772890455050625,
+      0.34375,
+      0.34375,
+      0.65625,
+      0.373130514900324,
+      -1.0,
+      0.5535241877642789,
+      -1.0,
+      -1.0,
+      -1.0,
+      0.5966548874533303,
+      -1.0,
+      -1.0,
+      0.03125,
+      0.03125,
+      -1.0,
+      -1.0,
+      0.03125,
+      0.6459315035600874,
+      -1.0,
+      0.16095435756439502,
+      0.03125,
+      0.03125,
+      0.19432621534632544,
+      0.18135798477365006,
+      0.7996600536055314,
+      0.8522511277674757,
+      0.8513877224254742,
+      -1.0,
+      0.9943130504254334,
+      0.4612652036895939,
+      0.34375,
+      0.29065266752008534,
+      0.65625,
+      0.09820240138037195,
+      0.03125,
+      0.48719041013374853,
+      -1.0,
+      -1.0,
+      0.12123748921670374,
+      0.1000450572754229,
+      0.6195157771543329,
+      -1.0,
+      -1.0
+    ],
+    "summary": {
+      "total_time": 10200.18111055137,
+      "total_distance": 75273.33791855346,
+      "time_work_base": 4406.4641404604645,
+      "time_nonwork_base": 5002.703099358721,
+      "time_maneuver_extra": 791.013870732187,
+      "time_service": 0.0,
+      "coverage_ratio": 1.0,
+      "resupply_count": 21,
+      "execution_count": 60,
+      "returned_to_depot": true,
+      "time_closure_error": 3.637978807091713e-12
+    },
+    "skipped_slots": 0,
+    "fallback_steps": 0,
+    "fallback_sources": {
+      "initialization": 0,
+      "sequence_exhausted": 0,
+      "skipped_slots": 0
+    },
+    "label": "inner",
+    "generation": 1,
+    "candidate": 0
+  },
+  "evaluations": 217,
+  "transitions": 12850,
+  "history": [
+    {
+      "evaluation": 1,
+      "seconds": 8.405306835004012,
+      "candidate_time_s": 8.405293064002763,
+      "completed": true,
+      "cost": 10315.112153084061,
+      "reason": "mission_complete",
+      "fallback_steps": 60,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 60,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": null,
+      "candidate": null,
+      "improved": true,
+      "best": 10315.112153084061,
+      "best_so_far_s": 10315.112153084061,
+      "best_source": "action_space_nearest_initialization",
+      "label": "action_space_nearest_initialization"
+    },
+    {
+      "evaluation": 2,
+      "seconds": 16.629122233993257,
+      "candidate_time_s": 8.21795302000828,
+      "completed": true,
+      "cost": 10315.112153084061,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 0,
+      "candidate": 0,
+      "improved": false,
+      "best": 10315.112153084061,
+      "best_so_far_s": 10315.112153084061,
+      "best_source": "action_space_nearest_initialization",
+      "label": "inner"
+    },
+    {
+      "evaluation": 3,
+      "seconds": 24.987375365002663,
+      "candidate_time_s": 8.351950021999073,
+      "completed": true,
+      "cost": 10315.112153084061,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 0,
+      "candidate": 0,
+      "improved": false,
+      "best": 10315.112153084061,
+      "best_so_far_s": 10315.112153084061,
+      "best_source": "action_space_nearest_initialization",
+      "label": "inner"
+    },
+    {
+      "evaluation": 4,
+      "seconds": 33.260810374005814,
+      "candidate_time_s": 8.268049926002277,
+      "completed": true,
+      "cost": 10833.622168777987,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 0,
+      "candidate": 0,
+      "improved": false,
+      "best": 10315.112153084061,
+      "best_so_far_s": 10315.112153084061,
+      "best_source": "action_space_nearest_initialization",
+      "label": "inner"
+    },
+    {
+      "evaluation": 5,
+      "seconds": 41.820281731997966,
+      "candidate_time_s": 8.553352873001131,
+      "completed": true,
+      "cost": 10836.615256610807,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 0,
+      "candidate": 0,
+      "improved": false,
+      "best": 10315.112153084061,
+      "best_so_far_s": 10315.112153084061,
+      "best_source": "action_space_nearest_initialization",
+      "label": "inner"
+    },
+    {
+      "evaluation": 6,
+      "seconds": 50.29634109599283,
+      "candidate_time_s": 8.470414244991844,
+      "completed": true,
+      "cost": 10892.836935517516,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 0,
+      "candidate": 0,
+      "improved": false,
+      "best": 10315.112153084061,
+      "best_so_far_s": 10315.112153084061,
+      "best_source": "action_space_nearest_initialization",
+      "label": "inner"
+    },
+    {
+      "evaluation": 7,
+      "seconds": 58.62685337700532,
+      "candidate_time_s": 8.32449965699925,
+      "completed": true,
+      "cost": 10796.76426109,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 0,
+      "candidate": 0,
+      "improved": false,
+      "best": 10315.112153084061,
+      "best_so_far_s": 10315.112153084061,
+      "best_source": "action_space_nearest_initialization",
+      "label": "inner"
+    },
+    {
+      "evaluation": 8,
+      "seconds": 67.01347782499215,
+      "candidate_time_s": 8.380356802997994,
+      "completed": true,
+      "cost": 10687.187019421699,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 0,
+      "candidate": 0,
+      "improved": false,
+      "best": 10315.112153084061,
+      "best_so_far_s": 10315.112153084061,
+      "best_source": "action_space_nearest_initialization",
+      "label": "inner"
+    },
+    {
+      "evaluation": 9,
+      "seconds": 75.48576241999399,
+      "candidate_time_s": 8.466203611998935,
+      "completed": true,
+      "cost": 10956.733810891228,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 0,
+      "candidate": 0,
+      "improved": false,
+      "best": 10315.112153084061,
+      "best_so_far_s": 10315.112153084061,
+      "best_source": "action_space_nearest_initialization",
+      "label": "inner"
+    },
+    {
+      "evaluation": 10,
+      "seconds": 83.69469664699864,
+      "candidate_time_s": 8.202981203998206,
+      "completed": true,
+      "cost": 10315.112153084061,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 0,
+      "candidate": 0,
+      "improved": false,
+      "best": 10315.112153084061,
+      "best_so_far_s": 10315.112153084061,
+      "best_source": "action_space_nearest_initialization",
+      "label": "inner"
+    },
+    {
+      "evaluation": 11,
+      "seconds": 92.13034207299643,
+      "candidate_time_s": 8.429608895996353,
+      "completed": true,
+      "cost": 10544.225808333498,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 0,
+      "candidate": 0,
+      "improved": false,
+      "best": 10315.112153084061,
+      "best_so_far_s": 10315.112153084061,
+      "best_source": "action_space_nearest_initialization",
+      "label": "inner"
+    },
+    {
+      "evaluation": 12,
+      "seconds": 100.33193334800308,
+      "candidate_time_s": 8.195846385002369,
+      "completed": true,
+      "cost": 10311.71427780616,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 0,
+      "candidate": 0,
+      "improved": true,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 13,
+      "seconds": 108.62270012299996,
+      "candidate_time_s": 8.28471169801196,
+      "completed": true,
+      "cost": 10564.979421238902,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 0,
+      "candidate": 0,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 14,
+      "seconds": 116.81891065399395,
+      "candidate_time_s": 8.190592044004006,
+      "completed": true,
+      "cost": 10775.107109655477,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 0,
+      "candidate": 0,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 15,
+      "seconds": 125.08215270200162,
+      "candidate_time_s": 8.257152423000662,
+      "completed": true,
+      "cost": 10670.00376388474,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 0,
+      "candidate": 0,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 16,
+      "seconds": 134.1743561339972,
+      "candidate_time_s": 9.08631814699038,
+      "completed": true,
+      "cost": 10599.92468753442,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 0,
+      "candidate": 0,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 17,
+      "seconds": 142.48230540000077,
+      "candidate_time_s": 8.301849789990229,
+      "completed": true,
+      "cost": 10776.521368776064,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 0,
+      "candidate": 0,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 18,
+      "seconds": 150.76096902499557,
+      "candidate_time_s": 8.272813229996245,
+      "completed": true,
+      "cost": 10722.873356998733,
+      "reason": "mission_complete",
+      "fallback_steps": 3,
+      "skipped_slots": 38,
+      "steps": 58,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 2,
+        "skipped_slots": 1
+      },
+      "generation": 0,
+      "candidate": 1,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 19,
+      "seconds": 158.9803185100027,
+      "candidate_time_s": 8.213560782998684,
+      "completed": true,
+      "cost": 10554.991245542278,
+      "reason": "mission_complete",
+      "fallback_steps": 3,
+      "skipped_slots": 38,
+      "steps": 58,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 2,
+        "skipped_slots": 1
+      },
+      "generation": 0,
+      "candidate": 1,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 20,
+      "seconds": 167.31809346099908,
+      "candidate_time_s": 8.33191586000612,
+      "completed": true,
+      "cost": 10923.020761970938,
+      "reason": "mission_complete",
+      "fallback_steps": 3,
+      "skipped_slots": 38,
+      "steps": 58,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 2,
+        "skipped_slots": 1
+      },
+      "generation": 0,
+      "candidate": 1,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 21,
+      "seconds": 175.5551305400004,
+      "candidate_time_s": 8.231134782996378,
+      "completed": true,
+      "cost": 11364.977727174368,
+      "reason": "mission_complete",
+      "fallback_steps": 3,
+      "skipped_slots": 38,
+      "steps": 58,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 2,
+        "skipped_slots": 1
+      },
+      "generation": 0,
+      "candidate": 1,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 22,
+      "seconds": 183.7719853000017,
+      "candidate_time_s": 8.210894606003421,
+      "completed": true,
+      "cost": 11145.515641042904,
+      "reason": "mission_complete",
+      "fallback_steps": 3,
+      "skipped_slots": 38,
+      "steps": 58,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 2,
+        "skipped_slots": 1
+      },
+      "generation": 0,
+      "candidate": 1,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 23,
+      "seconds": 192.18477030399663,
+      "candidate_time_s": 8.407416221001768,
+      "completed": true,
+      "cost": 10892.566766859769,
+      "reason": "mission_complete",
+      "fallback_steps": 3,
+      "skipped_slots": 38,
+      "steps": 58,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 2,
+        "skipped_slots": 1
+      },
+      "generation": 0,
+      "candidate": 1,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 24,
+      "seconds": 200.54065122599422,
+      "candidate_time_s": 8.349992263989407,
+      "completed": true,
+      "cost": 11153.396608338991,
+      "reason": "mission_complete",
+      "fallback_steps": 3,
+      "skipped_slots": 38,
+      "steps": 58,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 2,
+        "skipped_slots": 1
+      },
+      "generation": 0,
+      "candidate": 1,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 25,
+      "seconds": 208.9128489769937,
+      "candidate_time_s": 8.366154211995308,
+      "completed": true,
+      "cost": 11116.676066376735,
+      "reason": "mission_complete",
+      "fallback_steps": 3,
+      "skipped_slots": 38,
+      "steps": 58,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 2,
+        "skipped_slots": 1
+      },
+      "generation": 0,
+      "candidate": 1,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 26,
+      "seconds": 217.1339688769949,
+      "candidate_time_s": 8.215571300999727,
+      "completed": true,
+      "cost": 10554.991245542278,
+      "reason": "mission_complete",
+      "fallback_steps": 3,
+      "skipped_slots": 38,
+      "steps": 58,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 2,
+        "skipped_slots": 1
+      },
+      "generation": 0,
+      "candidate": 1,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 27,
+      "seconds": 225.31871346999833,
+      "candidate_time_s": 8.178914382006042,
+      "completed": true,
+      "cost": 10779.1217221071,
+      "reason": "mission_complete",
+      "fallback_steps": 3,
+      "skipped_slots": 38,
+      "steps": 58,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 2,
+        "skipped_slots": 1
+      },
+      "generation": 0,
+      "candidate": 1,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 28,
+      "seconds": 233.7369072069996,
+      "candidate_time_s": 8.41210297300131,
+      "completed": true,
+      "cost": 10891.171536694195,
+      "reason": "mission_complete",
+      "fallback_steps": 3,
+      "skipped_slots": 38,
+      "steps": 58,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 2,
+        "skipped_slots": 1
+      },
+      "generation": 0,
+      "candidate": 1,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 29,
+      "seconds": 242.04615289600042,
+      "candidate_time_s": 8.303051082999445,
+      "completed": true,
+      "cost": 10911.089421221455,
+      "reason": "mission_complete",
+      "fallback_steps": 3,
+      "skipped_slots": 38,
+      "steps": 58,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 2,
+        "skipped_slots": 1
+      },
+      "generation": 0,
+      "candidate": 1,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 30,
+      "seconds": 250.38413550400583,
+      "candidate_time_s": 8.332010812999215,
+      "completed": true,
+      "cost": 11087.58195350139,
+      "reason": "mission_complete",
+      "fallback_steps": 3,
+      "skipped_slots": 38,
+      "steps": 58,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 2,
+        "skipped_slots": 1
+      },
+      "generation": 0,
+      "candidate": 1,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 31,
+      "seconds": 258.63816940000106,
+      "candidate_time_s": 8.248194807005348,
+      "completed": true,
+      "cost": 10912.358592085604,
+      "reason": "mission_complete",
+      "fallback_steps": 3,
+      "skipped_slots": 38,
+      "steps": 58,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 2,
+        "skipped_slots": 1
+      },
+      "generation": 0,
+      "candidate": 1,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 32,
+      "seconds": 266.93582486899686,
+      "candidate_time_s": 8.29144132800866,
+      "completed": true,
+      "cost": 10923.020761970938,
+      "reason": "mission_complete",
+      "fallback_steps": 3,
+      "skipped_slots": 38,
+      "steps": 58,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 2,
+        "skipped_slots": 1
+      },
+      "generation": 0,
+      "candidate": 1,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 33,
+      "seconds": 275.13209823099896,
+      "candidate_time_s": 8.190582720999373,
+      "completed": true,
+      "cost": 10626.589098295464,
+      "reason": "mission_complete",
+      "fallback_steps": 3,
+      "skipped_slots": 38,
+      "steps": 58,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 2,
+        "skipped_slots": 1
+      },
+      "generation": 0,
+      "candidate": 1,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 34,
+      "seconds": 283.5620712469972,
+      "candidate_time_s": 8.42400908000127,
+      "completed": true,
+      "cost": 10591.11554919026,
+      "reason": "mission_complete",
+      "fallback_steps": 11,
+      "skipped_slots": 17,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 10,
+        "skipped_slots": 1
+      },
+      "generation": 0,
+      "candidate": 2,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 35,
+      "seconds": 291.8394805620046,
+      "candidate_time_s": 8.271212669991655,
+      "completed": true,
+      "cost": 10504.84087110542,
+      "reason": "mission_complete",
+      "fallback_steps": 11,
+      "skipped_slots": 17,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 10,
+        "skipped_slots": 1
+      },
+      "generation": 0,
+      "candidate": 2,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 36,
+      "seconds": 300.40539998500026,
+      "candidate_time_s": 8.55990543498774,
+      "completed": true,
+      "cost": 11107.533329328564,
+      "reason": "mission_complete",
+      "fallback_steps": 11,
+      "skipped_slots": 17,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 10,
+        "skipped_slots": 1
+      },
+      "generation": 0,
+      "candidate": 2,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 37,
+      "seconds": 309.11299302999396,
+      "candidate_time_s": 8.701366347988369,
+      "completed": true,
+      "cost": 11128.552067575158,
+      "reason": "mission_complete",
+      "fallback_steps": 11,
+      "skipped_slots": 17,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 10,
+        "skipped_slots": 1
+      },
+      "generation": 0,
+      "candidate": 2,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 38,
+      "seconds": 317.5762493460061,
+      "candidate_time_s": 8.457046102994354,
+      "completed": true,
+      "cost": 10821.928882785782,
+      "reason": "mission_complete",
+      "fallback_steps": 11,
+      "skipped_slots": 17,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 10,
+        "skipped_slots": 1
+      },
+      "generation": 0,
+      "candidate": 2,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 39,
+      "seconds": 326.040123978004,
+      "candidate_time_s": 8.458503868998378,
+      "completed": true,
+      "cost": 11005.176622020226,
+      "reason": "mission_complete",
+      "fallback_steps": 11,
+      "skipped_slots": 17,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 10,
+        "skipped_slots": 1
+      },
+      "generation": 0,
+      "candidate": 2,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 40,
+      "seconds": 334.59978565000347,
+      "candidate_time_s": 8.553460302995518,
+      "completed": true,
+      "cost": 10845.169523693832,
+      "reason": "mission_complete",
+      "fallback_steps": 11,
+      "skipped_slots": 17,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 10,
+        "skipped_slots": 1
+      },
+      "generation": 0,
+      "candidate": 2,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 41,
+      "seconds": 343.18844163599715,
+      "candidate_time_s": 8.582705206004903,
+      "completed": true,
+      "cost": 10939.57870016256,
+      "reason": "mission_complete",
+      "fallback_steps": 11,
+      "skipped_slots": 17,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 10,
+        "skipped_slots": 1
+      },
+      "generation": 0,
+      "candidate": 2,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 42,
+      "seconds": 351.463222417995,
+      "candidate_time_s": 8.269417132003582,
+      "completed": true,
+      "cost": 10504.84087110542,
+      "reason": "mission_complete",
+      "fallback_steps": 11,
+      "skipped_slots": 17,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 10,
+        "skipped_slots": 1
+      },
+      "generation": 0,
+      "candidate": 2,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 43,
+      "seconds": 359.821725116999,
+      "candidate_time_s": 8.352325972009567,
+      "completed": true,
+      "cost": 10443.772026997685,
+      "reason": "mission_complete",
+      "fallback_steps": 11,
+      "skipped_slots": 17,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 10,
+        "skipped_slots": 1
+      },
+      "generation": 0,
+      "candidate": 2,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 44,
+      "seconds": 368.1467684849922,
+      "candidate_time_s": 8.319791854999494,
+      "completed": true,
+      "cost": 10548.314841781972,
+      "reason": "mission_complete",
+      "fallback_steps": 11,
+      "skipped_slots": 17,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 10,
+        "skipped_slots": 1
+      },
+      "generation": 0,
+      "candidate": 2,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 45,
+      "seconds": 376.60548241199285,
+      "candidate_time_s": 8.452621007003472,
+      "completed": true,
+      "cost": 10715.515143765786,
+      "reason": "mission_complete",
+      "fallback_steps": 11,
+      "skipped_slots": 17,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 10,
+        "skipped_slots": 1
+      },
+      "generation": 0,
+      "candidate": 2,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 46,
+      "seconds": 384.95317903600517,
+      "candidate_time_s": 8.34150916300132,
+      "completed": true,
+      "cost": 10773.679351518294,
+      "reason": "mission_complete",
+      "fallback_steps": 11,
+      "skipped_slots": 17,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 10,
+        "skipped_slots": 1
+      },
+      "generation": 0,
+      "candidate": 2,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 47,
+      "seconds": 393.39964069200505,
+      "candidate_time_s": 8.440250726998784,
+      "completed": true,
+      "cost": 10885.541626069711,
+      "reason": "mission_complete",
+      "fallback_steps": 11,
+      "skipped_slots": 17,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 10,
+        "skipped_slots": 1
+      },
+      "generation": 0,
+      "candidate": 2,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 48,
+      "seconds": 401.6277419359976,
+      "candidate_time_s": 8.221945879995474,
+      "completed": true,
+      "cost": 10895.94203192704,
+      "reason": "mission_complete",
+      "fallback_steps": 11,
+      "skipped_slots": 17,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 10,
+        "skipped_slots": 1
+      },
+      "generation": 0,
+      "candidate": 2,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 49,
+      "seconds": 410.0569982099987,
+      "candidate_time_s": 8.4231411429937,
+      "completed": true,
+      "cost": 10612.152362609866,
+      "reason": "mission_complete",
+      "fallback_steps": 11,
+      "skipped_slots": 17,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 10,
+        "skipped_slots": 1
+      },
+      "generation": 0,
+      "candidate": 2,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 50,
+      "seconds": 418.4043691370025,
+      "candidate_time_s": 8.341128977001063,
+      "completed": true,
+      "cost": 10392.151373491408,
+      "reason": "mission_complete",
+      "fallback_steps": 1,
+      "skipped_slots": 2,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 1,
+        "skipped_slots": 0
+      },
+      "generation": 0,
+      "candidate": 3,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 51,
+      "seconds": 426.67911594400357,
+      "candidate_time_s": 8.26929357300105,
+      "completed": true,
+      "cost": 10345.734454484545,
+      "reason": "mission_complete",
+      "fallback_steps": 1,
+      "skipped_slots": 2,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 1,
+        "skipped_slots": 0
+      },
+      "generation": 0,
+      "candidate": 3,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 52,
+      "seconds": 435.2079524419969,
+      "candidate_time_s": 8.522834849994979,
+      "completed": true,
+      "cost": 10838.457946113766,
+      "reason": "mission_complete",
+      "fallback_steps": 1,
+      "skipped_slots": 2,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 1,
+        "skipped_slots": 0
+      },
+      "generation": 0,
+      "candidate": 3,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 53,
+      "seconds": 443.6120300350012,
+      "candidate_time_s": 8.39794090099167,
+      "completed": true,
+      "cost": 10718.461330776088,
+      "reason": "mission_complete",
+      "fallback_steps": 1,
+      "skipped_slots": 2,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 1,
+        "skipped_slots": 0
+      },
+      "generation": 0,
+      "candidate": 3,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 54,
+      "seconds": 452.1712418889947,
+      "candidate_time_s": 8.55311354000878,
+      "completed": true,
+      "cost": 10755.387475907672,
+      "reason": "mission_complete",
+      "fallback_steps": 1,
+      "skipped_slots": 2,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 1,
+        "skipped_slots": 0
+      },
+      "generation": 0,
+      "candidate": 3,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 55,
+      "seconds": 460.75141151399293,
+      "candidate_time_s": 8.574268701995607,
+      "completed": true,
+      "cost": 10794.995077624711,
+      "reason": "mission_complete",
+      "fallback_steps": 2,
+      "skipped_slots": 2,
+      "steps": 61,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 2,
+        "skipped_slots": 0
+      },
+      "generation": 0,
+      "candidate": 3,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 56,
+      "seconds": 469.1371948180022,
+      "candidate_time_s": 8.38027409100323,
+      "completed": true,
+      "cost": 10994.975892760087,
+      "reason": "mission_complete",
+      "fallback_steps": 1,
+      "skipped_slots": 2,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 1,
+        "skipped_slots": 0
+      },
+      "generation": 0,
+      "candidate": 3,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 57,
+      "seconds": 477.4242860660015,
+      "candidate_time_s": 8.281290933999117,
+      "completed": true,
+      "cost": 10828.369559394794,
+      "reason": "mission_complete",
+      "fallback_steps": 1,
+      "skipped_slots": 2,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 1,
+        "skipped_slots": 0
+      },
+      "generation": 0,
+      "candidate": 3,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 58,
+      "seconds": 485.88179231999675,
+      "candidate_time_s": 8.451373260992114,
+      "completed": true,
+      "cost": 10345.734454484545,
+      "reason": "mission_complete",
+      "fallback_steps": 1,
+      "skipped_slots": 2,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 1,
+        "skipped_slots": 0
+      },
+      "generation": 0,
+      "candidate": 3,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 59,
+      "seconds": 494.25251241099613,
+      "candidate_time_s": 8.364529685000889,
+      "completed": true,
+      "cost": 10384.080052460278,
+      "reason": "mission_complete",
+      "fallback_steps": 1,
+      "skipped_slots": 2,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 1,
+        "skipped_slots": 0
+      },
+      "generation": 0,
+      "candidate": 3,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 60,
+      "seconds": 502.5475065609935,
+      "candidate_time_s": 8.289401789996191,
+      "completed": true,
+      "cost": 10369.5618721415,
+      "reason": "mission_complete",
+      "fallback_steps": 1,
+      "skipped_slots": 2,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 1,
+        "skipped_slots": 0
+      },
+      "generation": 0,
+      "candidate": 3,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 61,
+      "seconds": 510.9047908670036,
+      "candidate_time_s": 8.351154153991956,
+      "completed": true,
+      "cost": 10610.10394921025,
+      "reason": "mission_complete",
+      "fallback_steps": 1,
+      "skipped_slots": 2,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 1,
+        "skipped_slots": 0
+      },
+      "generation": 0,
+      "candidate": 3,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 62,
+      "seconds": 519.144357060999,
+      "candidate_time_s": 8.233668608008884,
+      "completed": true,
+      "cost": 10397.12851985388,
+      "reason": "mission_complete",
+      "fallback_steps": 1,
+      "skipped_slots": 2,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 1,
+        "skipped_slots": 0
+      },
+      "generation": 0,
+      "candidate": 3,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 63,
+      "seconds": 527.7059008189972,
+      "candidate_time_s": 8.555309297997155,
+      "completed": true,
+      "cost": 10671.87838835272,
+      "reason": "mission_complete",
+      "fallback_steps": 1,
+      "skipped_slots": 2,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 1,
+        "skipped_slots": 0
+      },
+      "generation": 0,
+      "candidate": 3,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 64,
+      "seconds": 536.003063643002,
+      "candidate_time_s": 8.2909118749958,
+      "completed": true,
+      "cost": 10605.07307623103,
+      "reason": "mission_complete",
+      "fallback_steps": 1,
+      "skipped_slots": 2,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 1,
+        "skipped_slots": 0
+      },
+      "generation": 0,
+      "candidate": 3,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 65,
+      "seconds": 544.369170496997,
+      "candidate_time_s": 8.360010620002868,
+      "completed": true,
+      "cost": 10388.828927467926,
+      "reason": "mission_complete",
+      "fallback_steps": 1,
+      "skipped_slots": 2,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 1,
+        "skipped_slots": 0
+      },
+      "generation": 0,
+      "candidate": 3,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 66,
+      "seconds": 552.685114509004,
+      "candidate_time_s": 8.309711548004998,
+      "completed": true,
+      "cost": 10311.71427780616,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 0,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 67,
+      "seconds": 560.9008510769927,
+      "candidate_time_s": 8.209904982999433,
+      "completed": true,
+      "cost": 10315.112153084061,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 0,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 68,
+      "seconds": 569.3655655809998,
+      "candidate_time_s": 8.458571975992527,
+      "completed": true,
+      "cost": 10574.279412686237,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 0,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 69,
+      "seconds": 577.844002362006,
+      "candidate_time_s": 8.472298635999323,
+      "completed": true,
+      "cost": 10626.266404323977,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 0,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 70,
+      "seconds": 586.1163384370011,
+      "candidate_time_s": 8.266236392999417,
+      "completed": true,
+      "cost": 10677.843198240173,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 0,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 71,
+      "seconds": 594.5099224459991,
+      "candidate_time_s": 8.387386764996336,
+      "completed": true,
+      "cost": 10729.660514269295,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 0,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 72,
+      "seconds": 602.9358838680055,
+      "candidate_time_s": 8.419706486005452,
+      "completed": true,
+      "cost": 10681.102086670486,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 0,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 73,
+      "seconds": 611.2723119760049,
+      "candidate_time_s": 8.331116565008415,
+      "completed": true,
+      "cost": 10975.860029303678,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 0,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 74,
+      "seconds": 619.4501923920034,
+      "candidate_time_s": 8.171843604999594,
+      "completed": true,
+      "cost": 10311.71427780616,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 0,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 75,
+      "seconds": 627.8019818769972,
+      "candidate_time_s": 8.345703536993824,
+      "completed": true,
+      "cost": 10558.395835321973,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 0,
+      "improved": false,
+      "best": 10311.71427780616,
+      "best_so_far_s": 10311.71427780616,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 76,
+      "seconds": 636.2014294849942,
+      "candidate_time_s": 8.393509798988816,
+      "completed": true,
+      "cost": 10200.18111055137,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 0,
+      "improved": true,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 77,
+      "seconds": 644.4140319489961,
+      "candidate_time_s": 8.206556103992625,
+      "completed": true,
+      "cost": 10342.692084021848,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 78,
+      "seconds": 652.8520631360007,
+      "candidate_time_s": 8.43200066999998,
+      "completed": true,
+      "cost": 10770.719974878624,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 79,
+      "seconds": 661.0661627929949,
+      "candidate_time_s": 8.208001639010035,
+      "completed": true,
+      "cost": 10328.199037093862,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 80,
+      "seconds": 669.363986729004,
+      "candidate_time_s": 8.291738022002392,
+      "completed": true,
+      "cost": 10332.374802022789,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 81,
+      "seconds": 677.578285800002,
+      "candidate_time_s": 8.208086611994077,
+      "completed": true,
+      "cost": 10347.356062933237,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 82,
+      "seconds": 686.0104081259924,
+      "candidate_time_s": 8.425738146004733,
+      "completed": true,
+      "cost": 10636.462556281502,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 37,
+      "steps": 61,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 83,
+      "seconds": 694.4420796460035,
+      "candidate_time_s": 8.42541633399378,
+      "completed": true,
+      "cost": 10534.553574299234,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 37,
+      "steps": 61,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 84,
+      "seconds": 702.7544718309946,
+      "candidate_time_s": 8.30658775199845,
+      "completed": true,
+      "cost": 10981.100698080838,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 37,
+      "steps": 61,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 85,
+      "seconds": 711.2428648619971,
+      "candidate_time_s": 8.482170244998997,
+      "completed": true,
+      "cost": 11102.420303835363,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 37,
+      "steps": 61,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 86,
+      "seconds": 719.697549428005,
+      "candidate_time_s": 8.448908455000492,
+      "completed": true,
+      "cost": 10876.526570247466,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 37,
+      "steps": 61,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 87,
+      "seconds": 728.3026634760026,
+      "candidate_time_s": 8.598885831001098,
+      "completed": true,
+      "cost": 10842.675190483918,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 37,
+      "steps": 61,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 88,
+      "seconds": 736.7936512390006,
+      "candidate_time_s": 8.485235836007632,
+      "completed": true,
+      "cost": 10971.758785444936,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 37,
+      "steps": 61,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 89,
+      "seconds": 745.3526481869922,
+      "candidate_time_s": 8.552683126006741,
+      "completed": true,
+      "cost": 11035.416141614893,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 37,
+      "steps": 61,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 90,
+      "seconds": 753.7015898550017,
+      "candidate_time_s": 8.342721483000787,
+      "completed": true,
+      "cost": 10534.553574299234,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 37,
+      "steps": 61,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 91,
+      "seconds": 762.1851470639958,
+      "candidate_time_s": 8.477294190990506,
+      "completed": true,
+      "cost": 10741.831763083313,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 37,
+      "steps": 61,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 92,
+      "seconds": 770.7128671190003,
+      "candidate_time_s": 8.521520634996705,
+      "completed": true,
+      "cost": 10798.568929994804,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 37,
+      "steps": 61,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 93,
+      "seconds": 779.1722168959968,
+      "candidate_time_s": 8.453443523001624,
+      "completed": true,
+      "cost": 10901.86314949503,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 37,
+      "steps": 61,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 94,
+      "seconds": 787.6671729090012,
+      "candidate_time_s": 8.48864817499998,
+      "completed": true,
+      "cost": 10551.870129582585,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 37,
+      "steps": 61,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 95,
+      "seconds": 795.9351026380027,
+      "candidate_time_s": 8.2623603099928,
+      "completed": true,
+      "cost": 10705.179147950319,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 37,
+      "steps": 61,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 96,
+      "seconds": 804.5108467719983,
+      "candidate_time_s": 8.569873244006885,
+      "completed": true,
+      "cost": 10848.943348354585,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 37,
+      "steps": 61,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 97,
+      "seconds": 813.1978913380008,
+      "candidate_time_s": 8.680731076005031,
+      "completed": true,
+      "cost": 10833.855294478148,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 37,
+      "steps": 61,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 98,
+      "seconds": 821.1053208889934,
+      "candidate_time_s": 7.901144453004235,
+      "completed": true,
+      "cost": 10348.56857077171,
+      "reason": "mission_complete",
+      "fallback_steps": 32,
+      "skipped_slots": 13,
+      "steps": 57,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 31,
+        "skipped_slots": 1
+      },
+      "generation": 1,
+      "candidate": 2,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 99,
+      "seconds": 828.9102939040022,
+      "candidate_time_s": 7.799311966999085,
+      "completed": true,
+      "cost": 10348.56857077171,
+      "reason": "mission_complete",
+      "fallback_steps": 32,
+      "skipped_slots": 13,
+      "steps": 57,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 31,
+        "skipped_slots": 1
+      },
+      "generation": 1,
+      "candidate": 2,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 100,
+      "seconds": 837.0363643939927,
+      "candidate_time_s": 8.120385622998583,
+      "completed": true,
+      "cost": 10725.973383420262,
+      "reason": "mission_complete",
+      "fallback_steps": 33,
+      "skipped_slots": 13,
+      "steps": 58,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 32,
+        "skipped_slots": 1
+      },
+      "generation": 1,
+      "candidate": 2,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 101,
+      "seconds": 844.9791757369967,
+      "candidate_time_s": 7.937514187011402,
+      "completed": true,
+      "cost": 10647.253839148527,
+      "reason": "mission_complete",
+      "fallback_steps": 32,
+      "skipped_slots": 13,
+      "steps": 57,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 31,
+        "skipped_slots": 1
+      },
+      "generation": 1,
+      "candidate": 2,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 102,
+      "seconds": 852.9038227190031,
+      "candidate_time_s": 7.919459110009484,
+      "completed": true,
+      "cost": 10574.155177788805,
+      "reason": "mission_complete",
+      "fallback_steps": 32,
+      "skipped_slots": 13,
+      "steps": 57,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 31,
+        "skipped_slots": 1
+      },
+      "generation": 1,
+      "candidate": 2,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 103,
+      "seconds": 860.7062262120016,
+      "candidate_time_s": 7.796987576002721,
+      "completed": true,
+      "cost": 10558.977406256465,
+      "reason": "mission_complete",
+      "fallback_steps": 32,
+      "skipped_slots": 13,
+      "steps": 57,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 31,
+        "skipped_slots": 1
+      },
+      "generation": 1,
+      "candidate": 2,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 104,
+      "seconds": 868.7092987929936,
+      "candidate_time_s": 7.997164553991752,
+      "completed": true,
+      "cost": 10549.418175027458,
+      "reason": "mission_complete",
+      "fallback_steps": 32,
+      "skipped_slots": 13,
+      "steps": 57,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 31,
+        "skipped_slots": 1
+      },
+      "generation": 1,
+      "candidate": 2,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 105,
+      "seconds": 876.9508317389991,
+      "candidate_time_s": 8.235410737004713,
+      "completed": true,
+      "cost": 10707.732092836948,
+      "reason": "mission_complete",
+      "fallback_steps": 33,
+      "skipped_slots": 13,
+      "steps": 58,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 32,
+        "skipped_slots": 1
+      },
+      "generation": 1,
+      "candidate": 2,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 106,
+      "seconds": 884.8165788610058,
+      "candidate_time_s": 7.860381467005936,
+      "completed": true,
+      "cost": 10348.56857077171,
+      "reason": "mission_complete",
+      "fallback_steps": 32,
+      "skipped_slots": 13,
+      "steps": 57,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 31,
+        "skipped_slots": 1
+      },
+      "generation": 1,
+      "candidate": 2,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 107,
+      "seconds": 892.7749467179965,
+      "candidate_time_s": 7.952981607988477,
+      "completed": true,
+      "cost": 10642.208479277004,
+      "reason": "mission_complete",
+      "fallback_steps": 32,
+      "skipped_slots": 13,
+      "steps": 57,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 31,
+        "skipped_slots": 1
+      },
+      "generation": 1,
+      "candidate": 2,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 108,
+      "seconds": 900.6734239560028,
+      "candidate_time_s": 7.892424069999834,
+      "completed": true,
+      "cost": 10348.56857077171,
+      "reason": "mission_complete",
+      "fallback_steps": 32,
+      "skipped_slots": 13,
+      "steps": 57,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 31,
+        "skipped_slots": 1
+      },
+      "generation": 1,
+      "candidate": 2,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 109,
+      "seconds": 908.7601399349951,
+      "candidate_time_s": 8.080822452000575,
+      "completed": true,
+      "cost": 10487.59837796926,
+      "reason": "mission_complete",
+      "fallback_steps": 32,
+      "skipped_slots": 13,
+      "steps": 57,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 31,
+        "skipped_slots": 1
+      },
+      "generation": 1,
+      "candidate": 2,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 110,
+      "seconds": 916.6204890380031,
+      "candidate_time_s": 7.854502258996945,
+      "completed": true,
+      "cost": 10410.379844901521,
+      "reason": "mission_complete",
+      "fallback_steps": 32,
+      "skipped_slots": 13,
+      "steps": 57,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 31,
+        "skipped_slots": 1
+      },
+      "generation": 1,
+      "candidate": 2,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 111,
+      "seconds": 924.6397240799997,
+      "candidate_time_s": 8.013357750998694,
+      "completed": true,
+      "cost": 10549.418175027458,
+      "reason": "mission_complete",
+      "fallback_steps": 32,
+      "skipped_slots": 13,
+      "steps": 57,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 31,
+        "skipped_slots": 1
+      },
+      "generation": 1,
+      "candidate": 2,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 112,
+      "seconds": 932.7598090300016,
+      "candidate_time_s": 8.113962432995322,
+      "completed": true,
+      "cost": 10529.729217396798,
+      "reason": "mission_complete",
+      "fallback_steps": 32,
+      "skipped_slots": 13,
+      "steps": 57,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 31,
+        "skipped_slots": 1
+      },
+      "generation": 1,
+      "candidate": 2,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 113,
+      "seconds": 940.6316826870025,
+      "candidate_time_s": 7.866264791999129,
+      "completed": true,
+      "cost": 10348.170463651795,
+      "reason": "mission_complete",
+      "fallback_steps": 32,
+      "skipped_slots": 13,
+      "steps": 57,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 31,
+        "skipped_slots": 1
+      },
+      "generation": 1,
+      "candidate": 2,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 114,
+      "seconds": 948.9613648740051,
+      "candidate_time_s": 8.323710917000426,
+      "completed": true,
+      "cost": 10703.093313228423,
+      "reason": "mission_complete",
+      "fallback_steps": 12,
+      "skipped_slots": 1,
+      "steps": 61,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 12,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 3,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 115,
+      "seconds": 957.3976788169966,
+      "candidate_time_s": 8.429887744001462,
+      "completed": true,
+      "cost": 10706.491188506323,
+      "reason": "mission_complete",
+      "fallback_steps": 12,
+      "skipped_slots": 1,
+      "steps": 61,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 12,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 3,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 116,
+      "seconds": 965.9566815959988,
+      "candidate_time_s": 8.552412395001738,
+      "completed": true,
+      "cost": 10986.232259724953,
+      "reason": "mission_complete",
+      "fallback_steps": 12,
+      "skipped_slots": 1,
+      "steps": 61,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 12,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 3,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 117,
+      "seconds": 974.4981984210026,
+      "candidate_time_s": 8.535969780990854,
+      "completed": true,
+      "cost": 11128.556679378362,
+      "reason": "mission_complete",
+      "fallback_steps": 12,
+      "skipped_slots": 1,
+      "steps": 61,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 12,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 3,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 118,
+      "seconds": 983.0521055790014,
+      "candidate_time_s": 8.547718583999085,
+      "completed": true,
+      "cost": 11090.328503027988,
+      "reason": "mission_complete",
+      "fallback_steps": 13,
+      "skipped_slots": 1,
+      "steps": 62,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 13,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 3,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 119,
+      "seconds": 991.5591895660036,
+      "candidate_time_s": 8.500389328997699,
+      "completed": true,
+      "cost": 11076.534834163676,
+      "reason": "mission_complete",
+      "fallback_steps": 12,
+      "skipped_slots": 1,
+      "steps": 61,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 12,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 3,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 120,
+      "seconds": 1000.0087269369978,
+      "candidate_time_s": 8.443803237008979,
+      "completed": true,
+      "cost": 11054.351248739347,
+      "reason": "mission_complete",
+      "fallback_steps": 12,
+      "skipped_slots": 1,
+      "steps": 61,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 12,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 3,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 121,
+      "seconds": 1008.4987696089956,
+      "candidate_time_s": 8.484042932002922,
+      "completed": true,
+      "cost": 11166.420549364751,
+      "reason": "mission_complete",
+      "fallback_steps": 12,
+      "skipped_slots": 1,
+      "steps": 61,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 12,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 3,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 122,
+      "seconds": 1016.8549594299984,
+      "candidate_time_s": 8.35068261800916,
+      "completed": true,
+      "cost": 10703.093313228423,
+      "reason": "mission_complete",
+      "fallback_steps": 12,
+      "skipped_slots": 1,
+      "steps": 61,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 12,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 3,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 123,
+      "seconds": 1025.3103129160008,
+      "candidate_time_s": 8.449196376997861,
+      "completed": true,
+      "cost": 10704.835380908065,
+      "reason": "mission_complete",
+      "fallback_steps": 12,
+      "skipped_slots": 1,
+      "steps": 61,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 12,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 3,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 124,
+      "seconds": 1033.5896025020047,
+      "candidate_time_s": 8.27358651898976,
+      "completed": true,
+      "cost": 10936.446625230154,
+      "reason": "mission_complete",
+      "fallback_steps": 12,
+      "skipped_slots": 1,
+      "steps": 61,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 12,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 3,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 125,
+      "seconds": 1042.047148040001,
+      "candidate_time_s": 8.451107324988698,
+      "completed": true,
+      "cost": 10720.409848801071,
+      "reason": "mission_complete",
+      "fallback_steps": 12,
+      "skipped_slots": 1,
+      "steps": 61,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 12,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 3,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 126,
+      "seconds": 1050.4356122040044,
+      "candidate_time_s": 8.382551171991508,
+      "completed": true,
+      "cost": 10940.526315313738,
+      "reason": "mission_complete",
+      "fallback_steps": 12,
+      "skipped_slots": 1,
+      "steps": 61,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 12,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 3,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 127,
+      "seconds": 1058.7671611489932,
+      "candidate_time_s": 8.325996123006917,
+      "completed": true,
+      "cost": 10791.116495133887,
+      "reason": "mission_complete",
+      "fallback_steps": 12,
+      "skipped_slots": 1,
+      "steps": 61,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 12,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 3,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 128,
+      "seconds": 1067.4374925739976,
+      "candidate_time_s": 8.66418984500342,
+      "completed": true,
+      "cost": 10904.72888360661,
+      "reason": "mission_complete",
+      "fallback_steps": 12,
+      "skipped_slots": 1,
+      "steps": 61,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 12,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 3,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 129,
+      "seconds": 1075.855984060996,
+      "candidate_time_s": 8.412332221007091,
+      "completed": true,
+      "cost": 10920.439840301526,
+      "reason": "mission_complete",
+      "fallback_steps": 12,
+      "skipped_slots": 1,
+      "steps": 61,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 12,
+        "skipped_slots": 0
+      },
+      "generation": 1,
+      "candidate": 3,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 130,
+      "seconds": 1084.2394533360057,
+      "candidate_time_s": 8.377093161994708,
+      "completed": true,
+      "cost": 10200.18111055137,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 2,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 131,
+      "seconds": 1092.3978585779987,
+      "candidate_time_s": 8.152634190992103,
+      "completed": true,
+      "cost": 10315.112153084061,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 2,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 132,
+      "seconds": 1100.7594474999933,
+      "candidate_time_s": 8.35538454700145,
+      "completed": true,
+      "cost": 10863.188766929292,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 2,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 133,
+      "seconds": 1109.089015053003,
+      "candidate_time_s": 8.323617332003778,
+      "completed": true,
+      "cost": 10887.244807600433,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 2,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 134,
+      "seconds": 1117.5256115420052,
+      "candidate_time_s": 8.43036044400651,
+      "completed": true,
+      "cost": 10719.317095644306,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 2,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 135,
+      "seconds": 1125.810067422004,
+      "candidate_time_s": 8.278368258004775,
+      "completed": true,
+      "cost": 10686.157876941576,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 2,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 136,
+      "seconds": 1133.9926120549935,
+      "candidate_time_s": 8.176754813001025,
+      "completed": true,
+      "cost": 10776.162837363761,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 2,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 137,
+      "seconds": 1142.3213293070003,
+      "candidate_time_s": 8.32277162700484,
+      "completed": true,
+      "cost": 10630.462659220513,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 2,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 138,
+      "seconds": 1150.714511704995,
+      "candidate_time_s": 8.38687877600023,
+      "completed": true,
+      "cost": 10200.18111055137,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 2,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 139,
+      "seconds": 1158.8636104189936,
+      "candidate_time_s": 8.143113066995284,
+      "completed": true,
+      "cost": 10669.5036393163,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 2,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 140,
+      "seconds": 1167.2118267899932,
+      "candidate_time_s": 8.342155320002348,
+      "completed": true,
+      "cost": 10418.217593898677,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 2,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 141,
+      "seconds": 1175.4035173360026,
+      "candidate_time_s": 8.185700508998707,
+      "completed": true,
+      "cost": 10297.511647631256,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 2,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 142,
+      "seconds": 1183.7626046210062,
+      "candidate_time_s": 8.352850499009946,
+      "completed": true,
+      "cost": 10687.458603720675,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 2,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 143,
+      "seconds": 1192.0364654110017,
+      "candidate_time_s": 8.268155292011215,
+      "completed": true,
+      "cost": 10316.590802472318,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 2,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 144,
+      "seconds": 1200.3808169590047,
+      "candidate_time_s": 8.338077713007806,
+      "completed": true,
+      "cost": 10615.672234228337,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 2,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 145,
+      "seconds": 1208.5954865340027,
+      "candidate_time_s": 8.2084394810081,
+      "completed": true,
+      "cost": 10451.20172688461,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 2,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 146,
+      "seconds": 1216.9939597430057,
+      "candidate_time_s": 8.392162778996862,
+      "completed": true,
+      "cost": 10464.553309028466,
+      "reason": "mission_complete",
+      "fallback_steps": 43,
+      "skipped_slots": 4,
+      "steps": 59,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 42,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 147,
+      "seconds": 1225.2865877040022,
+      "candidate_time_s": 8.28683183499379,
+      "completed": true,
+      "cost": 10442.470465155313,
+      "reason": "mission_complete",
+      "fallback_steps": 43,
+      "skipped_slots": 4,
+      "steps": 59,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 42,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 148,
+      "seconds": 1233.4158728439943,
+      "candidate_time_s": 8.123245183989638,
+      "completed": true,
+      "cost": 10503.751338604763,
+      "reason": "mission_complete",
+      "fallback_steps": 42,
+      "skipped_slots": 4,
+      "steps": 58,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 41,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 149,
+      "seconds": 1241.6940296969988,
+      "candidate_time_s": 8.272916760004591,
+      "completed": true,
+      "cost": 10525.430961676053,
+      "reason": "mission_complete",
+      "fallback_steps": 43,
+      "skipped_slots": 4,
+      "steps": 59,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 42,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 150,
+      "seconds": 1249.978191645001,
+      "candidate_time_s": 8.278033959999448,
+      "completed": true,
+      "cost": 10452.953529488148,
+      "reason": "mission_complete",
+      "fallback_steps": 42,
+      "skipped_slots": 4,
+      "steps": 58,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 41,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 151,
+      "seconds": 1258.2389855759975,
+      "candidate_time_s": 8.2546552720014,
+      "completed": true,
+      "cost": 10364.801860096411,
+      "reason": "mission_complete",
+      "fallback_steps": 42,
+      "skipped_slots": 4,
+      "steps": 58,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 41,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 152,
+      "seconds": 1266.4955865469965,
+      "candidate_time_s": 8.251219205994857,
+      "completed": true,
+      "cost": 10506.709563196564,
+      "reason": "mission_complete",
+      "fallback_steps": 42,
+      "skipped_slots": 4,
+      "steps": 58,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 41,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 153,
+      "seconds": 1274.842735800994,
+      "candidate_time_s": 8.34087460199953,
+      "completed": true,
+      "cost": 10489.120998006541,
+      "reason": "mission_complete",
+      "fallback_steps": 43,
+      "skipped_slots": 4,
+      "steps": 59,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 42,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 154,
+      "seconds": 1283.011111062995,
+      "candidate_time_s": 8.16276407999976,
+      "completed": true,
+      "cost": 10364.801860096411,
+      "reason": "mission_complete",
+      "fallback_steps": 42,
+      "skipped_slots": 4,
+      "steps": 58,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 41,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 155,
+      "seconds": 1291.305812666993,
+      "candidate_time_s": 8.28873203099647,
+      "completed": true,
+      "cost": 10376.683571258232,
+      "reason": "mission_complete",
+      "fallback_steps": 42,
+      "skipped_slots": 4,
+      "steps": 58,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 41,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 156,
+      "seconds": 1299.7173477479955,
+      "candidate_time_s": 8.405509504009387,
+      "completed": true,
+      "cost": 10431.828941430455,
+      "reason": "mission_complete",
+      "fallback_steps": 43,
+      "skipped_slots": 4,
+      "steps": 59,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 42,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 157,
+      "seconds": 1308.031760575992,
+      "candidate_time_s": 8.30860876099905,
+      "completed": true,
+      "cost": 10472.406291802808,
+      "reason": "mission_complete",
+      "fallback_steps": 43,
+      "skipped_slots": 4,
+      "steps": 59,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 42,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 158,
+      "seconds": 1316.350562217005,
+      "candidate_time_s": 8.312734657010878,
+      "completed": true,
+      "cost": 10421.820734549814,
+      "reason": "mission_complete",
+      "fallback_steps": 43,
+      "skipped_slots": 4,
+      "steps": 59,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 42,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 159,
+      "seconds": 1324.6702128960023,
+      "candidate_time_s": 8.31376226201246,
+      "completed": true,
+      "cost": 10398.700521225905,
+      "reason": "mission_complete",
+      "fallback_steps": 43,
+      "skipped_slots": 4,
+      "steps": 59,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 42,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 160,
+      "seconds": 1332.9684633879951,
+      "candidate_time_s": 8.292225569995935,
+      "completed": true,
+      "cost": 10350.828654113398,
+      "reason": "mission_complete",
+      "fallback_steps": 42,
+      "skipped_slots": 4,
+      "steps": 58,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 41,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 161,
+      "seconds": 1341.1691194720042,
+      "candidate_time_s": 8.194824793987209,
+      "completed": true,
+      "cost": 10386.919717303917,
+      "reason": "mission_complete",
+      "fallback_steps": 42,
+      "skipped_slots": 4,
+      "steps": 58,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 41,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 162,
+      "seconds": 1348.7872336059954,
+      "candidate_time_s": 7.612168973995722,
+      "completed": true,
+      "cost": 10631.766309061788,
+      "reason": "mission_complete",
+      "fallback_steps": 26,
+      "skipped_slots": 22,
+      "steps": 56,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 25,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 2,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 163,
+      "seconds": 1356.6111475700018,
+      "candidate_time_s": 7.817790792993037,
+      "completed": true,
+      "cost": 10481.471862470016,
+      "reason": "mission_complete",
+      "fallback_steps": 26,
+      "skipped_slots": 22,
+      "steps": 56,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 25,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 2,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 164,
+      "seconds": 1364.4279320499918,
+      "candidate_time_s": 7.811566787990159,
+      "completed": true,
+      "cost": 10783.005207250008,
+      "reason": "mission_complete",
+      "fallback_steps": 26,
+      "skipped_slots": 22,
+      "steps": 56,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 25,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 2,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 165,
+      "seconds": 1372.1926691800036,
+      "candidate_time_s": 7.758618093008408,
+      "completed": true,
+      "cost": 10899.051450838608,
+      "reason": "mission_complete",
+      "fallback_steps": 26,
+      "skipped_slots": 22,
+      "steps": 56,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 25,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 2,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 166,
+      "seconds": 1379.9182814939995,
+      "candidate_time_s": 7.719793639000272,
+      "completed": true,
+      "cost": 10715.649274219664,
+      "reason": "mission_complete",
+      "fallback_steps": 26,
+      "skipped_slots": 22,
+      "steps": 56,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 25,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 2,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 167,
+      "seconds": 1387.720133697003,
+      "candidate_time_s": 7.796025114002987,
+      "completed": true,
+      "cost": 10830.09520882806,
+      "reason": "mission_complete",
+      "fallback_steps": 26,
+      "skipped_slots": 22,
+      "steps": 56,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 25,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 2,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 168,
+      "seconds": 1395.4180497869966,
+      "candidate_time_s": 7.692815716000041,
+      "completed": true,
+      "cost": 11024.826576953568,
+      "reason": "mission_complete",
+      "fallback_steps": 26,
+      "skipped_slots": 22,
+      "steps": 56,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 25,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 2,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 169,
+      "seconds": 1403.155952866,
+      "candidate_time_s": 7.7328225359960925,
+      "completed": true,
+      "cost": 10674.083146370385,
+      "reason": "mission_complete",
+      "fallback_steps": 26,
+      "skipped_slots": 22,
+      "steps": 56,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 25,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 2,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 170,
+      "seconds": 1410.843533495994,
+      "candidate_time_s": 7.681809378991602,
+      "completed": true,
+      "cost": 10481.471862470016,
+      "reason": "mission_complete",
+      "fallback_steps": 26,
+      "skipped_slots": 22,
+      "steps": 56,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 25,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 2,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 171,
+      "seconds": 1418.561680853003,
+      "candidate_time_s": 7.712591318995692,
+      "completed": true,
+      "cost": 10684.270835632242,
+      "reason": "mission_complete",
+      "fallback_steps": 26,
+      "skipped_slots": 22,
+      "steps": 56,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 25,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 2,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 172,
+      "seconds": 1426.2740855250013,
+      "candidate_time_s": 7.706622511002934,
+      "completed": true,
+      "cost": 10674.083146370385,
+      "reason": "mission_complete",
+      "fallback_steps": 26,
+      "skipped_slots": 22,
+      "steps": 56,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 25,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 2,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 173,
+      "seconds": 1433.8216048309987,
+      "candidate_time_s": 7.541712947000633,
+      "completed": true,
+      "cost": 10619.603942410655,
+      "reason": "mission_complete",
+      "fallback_steps": 26,
+      "skipped_slots": 22,
+      "steps": 56,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 25,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 2,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 174,
+      "seconds": 1441.6041243609943,
+      "candidate_time_s": 7.77667883799586,
+      "completed": true,
+      "cost": 10576.82192274095,
+      "reason": "mission_complete",
+      "fallback_steps": 26,
+      "skipped_slots": 22,
+      "steps": 56,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 25,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 2,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 175,
+      "seconds": 1449.2504688780027,
+      "candidate_time_s": 7.6410849779931596,
+      "completed": true,
+      "cost": 10561.05513785304,
+      "reason": "mission_complete",
+      "fallback_steps": 26,
+      "skipped_slots": 22,
+      "steps": 56,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 25,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 2,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 176,
+      "seconds": 1456.908108692005,
+      "candidate_time_s": 7.651516640005866,
+      "completed": true,
+      "cost": 10481.471862470016,
+      "reason": "mission_complete",
+      "fallback_steps": 26,
+      "skipped_slots": 22,
+      "steps": 56,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 25,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 2,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 177,
+      "seconds": 1464.5190043119946,
+      "candidate_time_s": 7.605143862005207,
+      "completed": true,
+      "cost": 10631.766309061788,
+      "reason": "mission_complete",
+      "fallback_steps": 26,
+      "skipped_slots": 22,
+      "steps": 56,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 25,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 2,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 178,
+      "seconds": 1472.7326039449981,
+      "candidate_time_s": 8.207432116993004,
+      "completed": true,
+      "cost": 10500.898154772138,
+      "reason": "mission_complete",
+      "fallback_steps": 40,
+      "skipped_slots": 9,
+      "steps": 59,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 39,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 3,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 179,
+      "seconds": 1481.0542529749946,
+      "candidate_time_s": 8.315368024996133,
+      "completed": true,
+      "cost": 10500.898154772138,
+      "reason": "mission_complete",
+      "fallback_steps": 40,
+      "skipped_slots": 9,
+      "steps": 59,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 39,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 3,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 180,
+      "seconds": 1489.6134622550017,
+      "candidate_time_s": 8.553313910000725,
+      "completed": true,
+      "cost": 10509.095513622902,
+      "reason": "mission_complete",
+      "fallback_steps": 40,
+      "skipped_slots": 9,
+      "steps": 59,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 39,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 3,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 181,
+      "seconds": 1498.498524634997,
+      "candidate_time_s": 8.87947103100305,
+      "completed": true,
+      "cost": 10578.07672338138,
+      "reason": "mission_complete",
+      "fallback_steps": 41,
+      "skipped_slots": 9,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 40,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 3,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 182,
+      "seconds": 1506.907624664993,
+      "candidate_time_s": 8.402827437006636,
+      "completed": true,
+      "cost": 10478.611074713523,
+      "reason": "mission_complete",
+      "fallback_steps": 40,
+      "skipped_slots": 9,
+      "steps": 59,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 39,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 3,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 183,
+      "seconds": 1515.2194404960028,
+      "candidate_time_s": 8.305804670002544,
+      "completed": true,
+      "cost": 10583.50917683583,
+      "reason": "mission_complete",
+      "fallback_steps": 40,
+      "skipped_slots": 9,
+      "steps": 59,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 39,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 3,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 184,
+      "seconds": 1523.7494134890003,
+      "candidate_time_s": 8.523757447008393,
+      "completed": true,
+      "cost": 10484.46044749432,
+      "reason": "mission_complete",
+      "fallback_steps": 40,
+      "skipped_slots": 9,
+      "steps": 59,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 39,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 3,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 185,
+      "seconds": 1532.4093380970007,
+      "candidate_time_s": 8.653791700999136,
+      "completed": true,
+      "cost": 10530.774966328512,
+      "reason": "mission_complete",
+      "fallback_steps": 40,
+      "skipped_slots": 9,
+      "steps": 59,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 39,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 3,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 186,
+      "seconds": 1540.7827040620032,
+      "candidate_time_s": 8.366961075007566,
+      "completed": true,
+      "cost": 10478.611074713523,
+      "reason": "mission_complete",
+      "fallback_steps": 40,
+      "skipped_slots": 9,
+      "steps": 59,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 39,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 3,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 187,
+      "seconds": 1549.7003813229967,
+      "candidate_time_s": 8.911490315003903,
+      "completed": true,
+      "cost": 10553.516771764147,
+      "reason": "mission_complete",
+      "fallback_steps": 40,
+      "skipped_slots": 9,
+      "steps": 59,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 39,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 3,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 188,
+      "seconds": 1557.9937319809978,
+      "candidate_time_s": 8.28718915799982,
+      "completed": true,
+      "cost": 10526.33290916894,
+      "reason": "mission_complete",
+      "fallback_steps": 40,
+      "skipped_slots": 9,
+      "steps": 59,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 39,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 3,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 189,
+      "seconds": 1566.334903377996,
+      "candidate_time_s": 8.334981893989607,
+      "completed": true,
+      "cost": 10490.273991721728,
+      "reason": "mission_complete",
+      "fallback_steps": 40,
+      "skipped_slots": 9,
+      "steps": 59,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 39,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 3,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 190,
+      "seconds": 1574.7247833449946,
+      "candidate_time_s": 8.383671554998728,
+      "completed": true,
+      "cost": 10437.051570134276,
+      "reason": "mission_complete",
+      "fallback_steps": 40,
+      "skipped_slots": 9,
+      "steps": 59,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 39,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 3,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 191,
+      "seconds": 1582.9165750980028,
+      "candidate_time_s": 8.185703059993102,
+      "completed": true,
+      "cost": 10499.992146927409,
+      "reason": "mission_complete",
+      "fallback_steps": 40,
+      "skipped_slots": 9,
+      "steps": 59,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 39,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 3,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 192,
+      "seconds": 1591.2537364699965,
+      "candidate_time_s": 8.33099521198892,
+      "completed": true,
+      "cost": 10483.312189667717,
+      "reason": "mission_complete",
+      "fallback_steps": 40,
+      "skipped_slots": 9,
+      "steps": 59,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 39,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 3,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 193,
+      "seconds": 1599.4826268040051,
+      "candidate_time_s": 8.222872155005462,
+      "completed": true,
+      "cost": 10500.898154772138,
+      "reason": "mission_complete",
+      "fallback_steps": 40,
+      "skipped_slots": 9,
+      "steps": 59,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 39,
+        "skipped_slots": 1
+      },
+      "generation": 2,
+      "candidate": 3,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 194,
+      "seconds": 1607.8642169069935,
+      "candidate_time_s": 8.37529713200638,
+      "completed": true,
+      "cost": 10200.18111055137,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 3,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 195,
+      "seconds": 1616.0356141079974,
+      "candidate_time_s": 8.165444335987559,
+      "completed": true,
+      "cost": 10315.112153084061,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 3,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 196,
+      "seconds": 1624.3136698159942,
+      "candidate_time_s": 8.271810007994645,
+      "completed": true,
+      "cost": 10612.761386034901,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 3,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 197,
+      "seconds": 1632.6994550639938,
+      "candidate_time_s": 8.379784036995261,
+      "completed": true,
+      "cost": 10681.411084434287,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 3,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 198,
+      "seconds": 1641.0639964120055,
+      "candidate_time_s": 8.358909219998168,
+      "completed": true,
+      "cost": 10735.182019897924,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 3,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 199,
+      "seconds": 1649.4257802380016,
+      "candidate_time_s": 8.355639911009348,
+      "completed": true,
+      "cost": 10741.303361995177,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 3,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 200,
+      "seconds": 1657.564305797001,
+      "candidate_time_s": 8.132853599992814,
+      "completed": true,
+      "cost": 10697.793067361745,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 3,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 201,
+      "seconds": 1665.9971900469973,
+      "candidate_time_s": 8.4267414539936,
+      "completed": true,
+      "cost": 10680.879282917329,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 3,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 202,
+      "seconds": 1674.3130189270014,
+      "candidate_time_s": 8.309686790991691,
+      "completed": true,
+      "cost": 10200.18111055137,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 3,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 203,
+      "seconds": 1682.5846438559965,
+      "candidate_time_s": 8.265517389998422,
+      "completed": true,
+      "cost": 10550.978895065371,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 3,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 204,
+      "seconds": 1691.1219752059988,
+      "candidate_time_s": 8.531249631996616,
+      "completed": true,
+      "cost": 10481.498366622123,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 3,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 205,
+      "seconds": 1699.5236009159999,
+      "candidate_time_s": 8.395509648995358,
+      "completed": true,
+      "cost": 10536.618619083201,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 3,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 206,
+      "seconds": 1707.7106421960052,
+      "candidate_time_s": 8.181452928998624,
+      "completed": true,
+      "cost": 10520.518431401611,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 3,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 207,
+      "seconds": 1716.0961063959985,
+      "candidate_time_s": 8.379271045007044,
+      "completed": true,
+      "cost": 10572.474702608604,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 3,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 208,
+      "seconds": 1724.5605165960005,
+      "candidate_time_s": 8.458170036989031,
+      "completed": true,
+      "cost": 10454.709494261511,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 3,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 209,
+      "seconds": 1732.934626397997,
+      "candidate_time_s": 8.36838930399972,
+      "completed": true,
+      "cost": 10629.379509373404,
+      "reason": "mission_complete",
+      "fallback_steps": 0,
+      "skipped_slots": 0,
+      "steps": 60,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 3,
+      "candidate": 0,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 210,
+      "seconds": 1741.8546863240044,
+      "candidate_time_s": 8.9138697990129,
+      "completed": true,
+      "cost": 10536.753028884486,
+      "reason": "mission_complete",
+      "fallback_steps": 8,
+      "skipped_slots": 5,
+      "steps": 62,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 7,
+        "skipped_slots": 1
+      },
+      "generation": 3,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 211,
+      "seconds": 1750.8621159350005,
+      "candidate_time_s": 9.001444421999622,
+      "completed": true,
+      "cost": 10626.410720345766,
+      "reason": "mission_complete",
+      "fallback_steps": 8,
+      "skipped_slots": 5,
+      "steps": 62,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 7,
+        "skipped_slots": 1
+      },
+      "generation": 3,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 212,
+      "seconds": 1759.5540512709995,
+      "candidate_time_s": 8.68656080198707,
+      "completed": true,
+      "cost": 10897.574378331885,
+      "reason": "mission_complete",
+      "fallback_steps": 8,
+      "skipped_slots": 5,
+      "steps": 62,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 7,
+        "skipped_slots": 1
+      },
+      "generation": 3,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 213,
+      "seconds": 1768.8168234390032,
+      "candidate_time_s": 9.256416971998988,
+      "completed": true,
+      "cost": 10888.936475794137,
+      "reason": "mission_complete",
+      "fallback_steps": 8,
+      "skipped_slots": 5,
+      "steps": 62,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 7,
+        "skipped_slots": 1
+      },
+      "generation": 3,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 214,
+      "seconds": 1777.9357797289995,
+      "candidate_time_s": 9.112563203001628,
+      "completed": true,
+      "cost": 10844.598118903095,
+      "reason": "mission_complete",
+      "fallback_steps": 8,
+      "skipped_slots": 5,
+      "steps": 62,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 7,
+        "skipped_slots": 1
+      },
+      "generation": 3,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 215,
+      "seconds": 1786.740030935005,
+      "candidate_time_s": 8.797812855002121,
+      "completed": true,
+      "cost": 10999.120197389724,
+      "reason": "mission_complete",
+      "fallback_steps": 8,
+      "skipped_slots": 5,
+      "steps": 62,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 7,
+        "skipped_slots": 1
+      },
+      "generation": 3,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 216,
+      "seconds": 1795.847677437996,
+      "candidate_time_s": 9.101347956006066,
+      "completed": true,
+      "cost": 10904.354122767258,
+      "reason": "mission_complete",
+      "fallback_steps": 8,
+      "skipped_slots": 5,
+      "steps": 62,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 7,
+        "skipped_slots": 1
+      },
+      "generation": 3,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    },
+    {
+      "evaluation": 217,
+      "seconds": 1800.0165095150005,
+      "candidate_time_s": 4.163280527995084,
+      "completed": false,
+      "cost": null,
+      "reason": "wall_limit",
+      "fallback_steps": 0,
+      "skipped_slots": 1,
+      "steps": 23,
+      "fallback_sources": {
+        "initialization": 0,
+        "sequence_exhausted": 0,
+        "skipped_slots": 0
+      },
+      "generation": 3,
+      "candidate": 1,
+      "improved": false,
+      "best": 10200.18111055137,
+      "best_so_far_s": 10200.18111055137,
+      "best_source": "inner",
+      "label": "inner"
+    }
+  ],
+  "refresh_records": [
+    {
+      "evaluation": 1,
+      "seconds": 8.405239561005146,
+      "candidate_time_s": 8.405226584000047,
+      "cost": 10315.112153084061,
+      "label": "action_space_nearest_initialization",
+      "generation": null,
+      "candidate": null,
+      "actions": [
+        [
+          "field-25",
+          "B2",
+          "B2"
+        ],
+        [
+          "field-24",
+          "B2",
+          "B2"
+        ],
+        [
+          "field-24",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-24",
+          "B2",
+          "B2"
+        ],
+        [
+          "field-23",
+          "B2",
+          "B2"
+        ],
+        [
+          "field-22",
+          "B2",
+          "B2"
+        ],
+        [
+          "field-26",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-27",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-27",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-22",
+          "B2",
+          "B2"
+        ],
+        [
+          "field-21",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-7",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-8",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-27",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-28",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-3",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-9",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-13",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-8",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-6",
+          "B2",
+          "B2"
+        ],
+        [
+          "field-5",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-21",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-15",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-15",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-5",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-4",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-4",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-4",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-3",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-29",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-29",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-2",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-30",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-13",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-17",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-17",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-14",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-15",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-18",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-12",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-11",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-30",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-1",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-1",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-2",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-1",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-10",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-17",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-16",
+          "B2",
+          "B2"
+        ],
+        [
+          "field-16",
+          "B2",
+          "B2"
+        ],
+        [
+          "field-11",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-10",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-10",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-16",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-18",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-19",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-20",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-20",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-20",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-10",
+          "B1",
+          "B1"
+        ]
+      ]
+    },
+    {
+      "evaluation": 12,
+      "seconds": 100.33186537500296,
+      "candidate_time_s": 8.195779082001536,
+      "cost": 10311.71427780616,
+      "label": "inner",
+      "generation": 0,
+      "candidate": 0,
+      "actions": [
+        [
+          "field-25",
+          "B2",
+          "B2"
+        ],
+        [
+          "field-24",
+          "B2",
+          "B2"
+        ],
+        [
+          "field-24",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-24",
+          "B2",
+          "B2"
+        ],
+        [
+          "field-23",
+          "B2",
+          "B2"
+        ],
+        [
+          "field-22",
+          "B2",
+          "B2"
+        ],
+        [
+          "field-26",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-27",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-27",
+          "B1",
+          "B3"
+        ],
+        [
+          "field-22",
+          "B2",
+          "B2"
+        ],
+        [
+          "field-21",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-7",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-8",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-27",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-28",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-3",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-9",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-13",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-8",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-6",
+          "B2",
+          "B2"
+        ],
+        [
+          "field-5",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-21",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-15",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-15",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-5",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-4",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-4",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-4",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-3",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-29",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-29",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-2",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-30",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-13",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-17",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-17",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-14",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-15",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-18",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-12",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-11",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-30",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-1",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-1",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-2",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-1",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-10",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-17",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-16",
+          "B2",
+          "B2"
+        ],
+        [
+          "field-16",
+          "B2",
+          "B2"
+        ],
+        [
+          "field-11",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-10",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-10",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-16",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-18",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-19",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-20",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-20",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-20",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-10",
+          "B1",
+          "B1"
+        ]
+      ]
+    },
+    {
+      "evaluation": 76,
+      "seconds": 636.2013545450027,
+      "candidate_time_s": 8.393435496996972,
+      "cost": 10200.18111055137,
+      "label": "inner",
+      "generation": 1,
+      "candidate": 0,
+      "actions": [
+        [
+          "field-25",
+          "B2",
+          "B2"
+        ],
+        [
+          "field-24",
+          "B3",
+          "B0"
+        ],
+        [
+          "field-24",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-24",
+          "B0",
+          "B1"
+        ],
+        [
+          "field-23",
+          "B3",
+          "B0"
+        ],
+        [
+          "field-22",
+          "B2",
+          "B2"
+        ],
+        [
+          "field-26",
+          "B1",
+          "B2"
+        ],
+        [
+          "field-27",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-27",
+          "B1",
+          "B3"
+        ],
+        [
+          "field-22",
+          "B2",
+          "B0"
+        ],
+        [
+          "field-21",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-7",
+          "B1",
+          "B2"
+        ],
+        [
+          "field-8",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-27",
+          "B2",
+          "B0"
+        ],
+        [
+          "field-28",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-3",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-9",
+          "B2",
+          "B2"
+        ],
+        [
+          "field-13",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-8",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-6",
+          "B2",
+          "B2"
+        ],
+        [
+          "field-5",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-21",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-15",
+          "B2",
+          "B0"
+        ],
+        [
+          "field-15",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-5",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-4",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-4",
+          "B2",
+          "B1"
+        ],
+        [
+          "field-4",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-3",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-29",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-29",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-2",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-30",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-13",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-17",
+          "B2",
+          "B2"
+        ],
+        [
+          "field-17",
+          "B2",
+          "B2"
+        ],
+        [
+          "field-14",
+          "B0",
+          "B2"
+        ],
+        [
+          "field-15",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-18",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-12",
+          "B0",
+          "B3"
+        ],
+        [
+          "field-11",
+          "B0",
+          "B2"
+        ],
+        [
+          "field-30",
+          "B3",
+          "B0"
+        ],
+        [
+          "field-1",
+          "B3",
+          "B1"
+        ],
+        [
+          "field-1",
+          "B3",
+          "B1"
+        ],
+        [
+          "field-2",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-1",
+          "B3",
+          "B3"
+        ],
+        [
+          "field-10",
+          "B1",
+          "B3"
+        ],
+        [
+          "field-17",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-16",
+          "B1",
+          "B0"
+        ],
+        [
+          "field-16",
+          "B2",
+          "B2"
+        ],
+        [
+          "field-11",
+          "B0",
+          "B1"
+        ],
+        [
+          "field-10",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-10",
+          "B1",
+          "B3"
+        ],
+        [
+          "field-16",
+          "B1",
+          "B1"
+        ],
+        [
+          "field-18",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-19",
+          "B0",
+          "B1"
+        ],
+        [
+          "field-20",
+          "B0",
+          "B1"
+        ],
+        [
+          "field-20",
+          "B2",
+          "B1"
+        ],
+        [
+          "field-20",
+          "B0",
+          "B0"
+        ],
+        [
+          "field-10",
+          "B1",
+          "B1"
+        ]
+      ]
+    }
+  ],
+  "inner_quotas": [
+    {
+      "generation": 0,
+      "candidate": 0,
+      "planned": 16,
+      "evaluations": 16,
+      "completed": true,
+      "interruption": null,
+      "cost": 10311.71427780616,
+      "best_complete": 10311.71427780616
+    },
+    {
+      "generation": 0,
+      "candidate": 1,
+      "planned": 16,
+      "evaluations": 16,
+      "completed": true,
+      "interruption": null,
+      "cost": 10554.991245542278,
+      "best_complete": 10311.71427780616
+    },
+    {
+      "generation": 0,
+      "candidate": 2,
+      "planned": 16,
+      "evaluations": 16,
+      "completed": true,
+      "interruption": null,
+      "cost": 10443.772026997685,
+      "best_complete": 10311.71427780616
+    },
+    {
+      "generation": 0,
+      "candidate": 3,
+      "planned": 16,
+      "evaluations": 16,
+      "completed": true,
+      "interruption": null,
+      "cost": 10345.734454484545,
+      "best_complete": 10311.71427780616
+    },
+    {
+      "generation": 1,
+      "candidate": 0,
+      "planned": 16,
+      "evaluations": 16,
+      "completed": true,
+      "interruption": null,
+      "cost": 10200.18111055137,
+      "best_complete": 10200.18111055137
+    },
+    {
+      "generation": 1,
+      "candidate": 1,
+      "planned": 16,
+      "evaluations": 16,
+      "completed": true,
+      "interruption": null,
+      "cost": 10534.553574299234,
+      "best_complete": 10200.18111055137
+    },
+    {
+      "generation": 1,
+      "candidate": 2,
+      "planned": 16,
+      "evaluations": 16,
+      "completed": true,
+      "interruption": null,
+      "cost": 10348.170463651795,
+      "best_complete": 10200.18111055137
+    },
+    {
+      "generation": 1,
+      "candidate": 3,
+      "planned": 16,
+      "evaluations": 16,
+      "completed": true,
+      "interruption": null,
+      "cost": 10703.093313228423,
+      "best_complete": 10200.18111055137
+    },
+    {
+      "generation": 2,
+      "candidate": 0,
+      "planned": 16,
+      "evaluations": 16,
+      "completed": true,
+      "interruption": null,
+      "cost": 10200.18111055137,
+      "best_complete": 10200.18111055137
+    },
+    {
+      "generation": 2,
+      "candidate": 1,
+      "planned": 16,
+      "evaluations": 16,
+      "completed": true,
+      "interruption": null,
+      "cost": 10350.828654113398,
+      "best_complete": 10200.18111055137
+    },
+    {
+      "generation": 2,
+      "candidate": 2,
+      "planned": 16,
+      "evaluations": 16,
+      "completed": true,
+      "interruption": null,
+      "cost": 10481.471862470016,
+      "best_complete": 10200.18111055137
+    },
+    {
+      "generation": 2,
+      "candidate": 3,
+      "planned": 16,
+      "evaluations": 16,
+      "completed": true,
+      "interruption": null,
+      "cost": 10437.051570134276,
+      "best_complete": 10200.18111055137
+    },
+    {
+      "generation": 3,
+      "candidate": 0,
+      "planned": 16,
+      "evaluations": 16,
+      "completed": true,
+      "interruption": null,
+      "cost": 10200.18111055137,
+      "best_complete": 10200.18111055137
+    },
+    {
+      "generation": 3,
+      "candidate": 1,
+      "planned": 16,
+      "evaluations": 8,
+      "completed": false,
+      "interruption": "wall_limit",
+      "cost": null,
+      "best_complete": 10200.18111055137
+    }
+  ],
+  "outer_records": [
+    {
+      "generation": 0,
+      "attempted": 4,
+      "completed_quotas": 4,
+      "population_size": 4,
+      "completed_round": true,
+      "produced_children": 3,
+      "best_complete": 10311.71427780616
+    },
+    {
+      "generation": 1,
+      "attempted": 4,
+      "completed_quotas": 4,
+      "population_size": 4,
+      "completed_round": true,
+      "produced_children": 3,
+      "best_complete": 10200.18111055137
+    },
+    {
+      "generation": 2,
+      "attempted": 4,
+      "completed_quotas": 4,
+      "population_size": 4,
+      "completed_round": true,
+      "produced_children": 3,
+      "best_complete": 10200.18111055137
+    },
+    {
+      "generation": 3,
+      "attempted": 2,
+      "completed_quotas": 1,
+      "population_size": 4,
+      "completed_round": false,
+      "produced_children": 0,
+      "best_complete": 10200.18111055137
+    }
+  ],
+  "outer_generations_completed": 3,
+  "outer_generations_attempted": 4,
+  "outer_candidates_attempted": 14,
+  "outer_candidates_completed": 13,
+  "search_seconds": 1800.0195918569952,
+  "replay_seconds": 8.293304361999617,
+  "replay_summary": {
+    "total_time": 10200.18111055137,
+    "total_distance": 75273.33791855346,
+    "time_work_base": 4406.4641404604645,
+    "time_nonwork_base": 5002.703099358721,
+    "time_maneuver_extra": 791.013870732187,
+    "time_service": 0.0,
+    "coverage_ratio": 1.0,
+    "resupply_count": 21,
+    "execution_count": 60,
+    "returned_to_depot": true,
+    "time_closure_error": 3.637978807091713e-12
+  },
+  "termination": "wall_limit",
+  "instance_seed": 2500023,
+  "snapshot_sha256": "59d109a56a194f0afd027c027f9507c0d72b15c6b1ec9f8bd1b84c9e58e0eb92",
+  "search_seed": 42,
+  "queue_wall_seconds": 1808.390190532009
+}

@@ -1,0 +1,5 @@
+num_fields,common_evaluation,metric,mean_GA_total_minus_CHANet_total,n
+10,184,total_time,34.76695092967586,30
+15,240,total_time,73.43481557448165,30
+20,203,total_time,168.79358647752025,30
+30,98,total_time,226.78592949220578,30

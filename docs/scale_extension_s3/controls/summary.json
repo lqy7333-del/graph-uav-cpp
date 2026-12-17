@@ -1,0 +1,135 @@
+{
+  "panel": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/nested_ga/independent30/panel",
+  "fields": 30,
+  "models": {
+    "ga_initializer": {
+      "completed": 30,
+      "mean_total_time": 10948.882910150693,
+      "mean_components": {
+        "time_work_base": 4309.174615970288,
+        "time_nonwork_base": 5698.610570435485,
+        "time_maneuver_extra": 941.0977237449201,
+        "time_service": 0.0
+      },
+      "mean_distance": 80062.2814912462,
+      "mean_visits": 60.96666666666667,
+      "mean_resupplies": 20.3,
+      "replay_all": true,
+      "mean_eval_wall_seconds": 9.52014286553349
+    },
+    "A10_u1060": {
+      "completed": 30,
+      "mean_total_time": 10673.52283325302,
+      "mean_components": {
+        "time_work_base": 4278.424300439944,
+        "time_nonwork_base": 5471.036481376702,
+        "time_maneuver_extra": 924.0620514363741,
+        "time_service": 0.0
+      },
+      "mean_distance": 77995.68625453318,
+      "mean_visits": 55.233333333333334,
+      "mean_resupplies": 20.3,
+      "replay_all": true,
+      "mean_eval_wall_seconds": 11.740789714733182
+    },
+    "A10_u1200": {
+      "completed": 30,
+      "mean_total_time": 10595.45066570695,
+      "mean_components": {
+        "time_work_base": 4283.021910496549,
+        "time_nonwork_base": 5403.204973982177,
+        "time_maneuver_extra": 909.2237812282261,
+        "time_service": 0.0
+      },
+      "mean_distance": 77489.8150758298,
+      "mean_visits": 56.03333333333333,
+      "mean_resupplies": 20.3,
+      "replay_all": true,
+      "mean_eval_wall_seconds": 11.96087093290007
+    },
+    "A30_u1060": {
+      "completed": 30,
+      "mean_total_time": 10528.560059457692,
+      "mean_components": {
+        "time_work_base": 4280.4727478873865,
+        "time_nonwork_base": 5335.357208211379,
+        "time_maneuver_extra": 912.7301033589272,
+        "time_service": 0.0
+      },
+      "mean_distance": 76926.63964879014,
+      "mean_visits": 55.63333333333333,
+      "mean_resupplies": 20.3,
+      "replay_all": true,
+      "mean_eval_wall_seconds": 11.789493144766675
+    },
+    "A30_u1200": {
+      "completed": 30,
+      "mean_total_time": 10552.378986100415,
+      "mean_components": {
+        "time_work_base": 4282.731276558869,
+        "time_nonwork_base": 5366.258604527134,
+        "time_maneuver_extra": 903.3891050144133,
+        "time_service": 0.0
+      },
+      "mean_distance": 77191.91904868801,
+      "mean_visits": 56.46666666666667,
+      "mean_resupplies": 20.3,
+      "replay_all": true,
+      "mean_eval_wall_seconds": 12.150917483600521
+    }
+  },
+  "rows": 150,
+  "code_sha": "e699826c5703da00527efd157da5b125f94270b7",
+  "checkpoints": {
+    "A10_u1060": {
+      "path": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/episode10/formal_random_instances_s42/ckpt_update_1060.pt",
+      "sha256": "82d67f410750cc525e1a9d23a9a542bea3bdd51ce789669cd16067818d70bc14"
+    },
+    "A10_u1200": {
+      "path": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/episode10/formal_random_instances_s42/ckpt_update_1200.pt",
+      "sha256": "10adbffca211cbb711793d3b2d19182a0ec66329cf40151ce8523185d0c63ab4"
+    },
+    "A30_u1060": {
+      "path": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/episode30/formal_random_instances_s42/ckpt_update_1060.pt",
+      "sha256": "48cc6a438ae272cf1592455eb963ee4acb0c33870389dab6a13d569bb68cc496"
+    },
+    "A30_u1200": {
+      "path": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/episode30/formal_random_instances_s42/ckpt_update_1200.pt",
+      "sha256": "3fbd50d3aee6a8e4103fc4822a8498db660ce2078d0fc0248f644dc2d8bb473a"
+    }
+  },
+  "hardware": {
+    "device": "NVIDIA GeForce RTX 5090",
+    "model_loads": {
+      "ga_initializer": {
+        "device": "CPU",
+        "load_wall_seconds": 0
+      },
+      "A10_u1060": {
+        "device": "NVIDIA GeForce RTX 5090",
+        "load_wall_seconds": 0.3412200240018137,
+        "checkpoint": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/episode10/formal_random_instances_s42/ckpt_update_1060.pt",
+        "sha256": "82d67f410750cc525e1a9d23a9a542bea3bdd51ce789669cd16067818d70bc14"
+      },
+      "A10_u1200": {
+        "device": "NVIDIA GeForce RTX 5090",
+        "load_wall_seconds": 0.2922734630010382,
+        "checkpoint": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/episode10/formal_random_instances_s42/ckpt_update_1200.pt",
+        "sha256": "10adbffca211cbb711793d3b2d19182a0ec66329cf40151ce8523185d0c63ab4"
+      },
+      "A30_u1060": {
+        "device": "NVIDIA GeForce RTX 5090",
+        "load_wall_seconds": 1.302427645001444,
+        "checkpoint": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/episode30/formal_random_instances_s42/ckpt_update_1060.pt",
+        "sha256": "48cc6a438ae272cf1592455eb963ee4acb0c33870389dab6a13d569bb68cc496"
+      },
+      "A30_u1200": {
+        "device": "NVIDIA GeForce RTX 5090",
+        "load_wall_seconds": 1.2937922029996116,
+        "checkpoint": "/home/ps/Desktop/Graph_planning/graph-uav-experiments/episode30/formal_random_instances_s42/ckpt_update_1200.pt",
+        "sha256": "3fbd50d3aee6a8e4103fc4822a8498db660ce2078d0fc0248f644dc2d8bb473a"
+      }
+    },
+    "torch": "2.14.1+cu130"
+  }
+}
